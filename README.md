@@ -32,11 +32,20 @@ The fields are those of `scripts/dataformat.py`, with these conventions and addi
 - `stex_sig`, `stex_macro`: those of the sTeX symbol, only where there is an alignment
 
 Corrections to the alignments go to `from-mathlib/alignments.tsv`, and corrections to the wordings to mathlib-informath. To rebuild
-(with `mathlib-informath`, `informath` and `mathlib4` beside this directory, and `W` a working directory):
+(with `mathlib-informath` and `informath` beside this directory):
+
+    python3 scripts/from_mathlib.py
+
+This is enough when only wordings or alignments have changed. The Lean types are in `from-mathlib/lean-types.jsonl.gz`.
+When mathlib-informath has new constants (the script warns about them) or a new Mathlib, make that file again first,
+with `mathlib4` beside this directory and `W` a working directory:
 
     python3 scripts/symbol_table.py ../mathlib-informath > $W/names.txt
-    (cd ../mathlib-informath; lake env lean --run ../mathlex/scripts/LeanTypes.lean < $W/names.txt > $W/types.jsonl)
-    python3 scripts/from_mathlib.py -types $W/types.jsonl
+    (cd ../mathlib-informath; lake env lean --run ../mathlex/scripts/LeanTypes.lean < $W/names.txt | gzip -9 > $W/types.gz) && mv $W/types.gz from-mathlib/lean-types.jsonl.gz
+
+The script also warns about alignments whose constant no longer has an entry, as after a renaming.
+It needs the files that mathlib-informath generates in `out/` (`definitions.jsonl`, `definition-table.tsv`, `signatures.tsv`), which are not in its repository.
+Push mathlib-informath and informath first, as the data links to their pages and to the lines of their symbol tables.
 
 Candidates for more alignments, to be reviewed (most are wrong, as the words are ambiguous):
 

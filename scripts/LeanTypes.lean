@@ -1,13 +1,13 @@
 import Mathlib
 /-! The Lean types and cross-references of Mathlib constants, for
 scripts/from_mathlib.py.  Reads constant names, one per line, on stdin and
-prints one JSON object per line: name, kind, module, type (as `#check` shows
+prints one JSON object per line, with kind null if Mathlib has no such constant: name, kind, module, type (as `#check` shows
 the ∀ form), signature, and the tags of Mathlib's own cross-reference
 attributes (`@[wikidata Q11518]`, `@[stacks 01AB]`, ...).
 
 Run in mathlib-informath, whose Lake environment has Mathlib:
 
-    lake env lean --run ../mathlex/scripts/LeanTypes.lean < names.txt > types.jsonl
+    lake env lean --run ../mathlex/scripts/LeanTypes.lean < names.txt | gzip -9 > ../mathlex/from-mathlib/lean-types.jsonl.gz
 -/
 open Lean Meta
 
@@ -37,7 +37,9 @@ unsafe def main : IO Unit := do
     let l ← stdin.getLine
     if l.isEmpty then break
     let n := l.trimAscii.toString.toName
-    let some ci := env.find? n | continue
+    let some ci := env.find? n
+      | stdout.putStrLn (Json.mkObj [("lean", l.trimAscii.toString), ("kind", Json.null)]).compress
+        continue
     let act : MetaM (String × String) := do
       let ty ← ppExpr ci.type
       let sig ← PrettyPrinter.ppSignature n

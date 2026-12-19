@@ -2,9 +2,11 @@
 """from-mathlib/mathlib.jsonl: one entry, in the format of dataformat.py, for
 each Mathlib concept with an entry in the symbol tables of mathlib-informath.
 
-    python3 scripts/symbol_table.py $MI > $W/names.txt
-    (cd $MI; lake env lean --run $MATHLEX/scripts/LeanTypes.lean < $W/names.txt > $W/types.jsonl)
-    python3 scripts/from_mathlib.py -mi $MI -types $W/types.jsonl
+    python3 scripts/from_mathlib.py
+
+The Lean types are read from from-mathlib/lean-types.jsonl.gz, to be made again
+when there are new constants or a new Mathlib (see LeanTypes.lean and README.md);
+the script tells which constants are not in that file.
 
 The trees are Informath's own: RunInformath prints the symbol table as it
 reads it, each entry a GF function with its argument profile.  The example of
@@ -173,7 +175,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('-mi', default=os.path.join(HERE, '../mathlib-informath'))
     ap.add_argument('-informath', default=os.path.join(HERE, '../informath'))
-    ap.add_argument('-types', nargs='+', required=True)
+    ap.add_argument('-types', nargs='+', default=[os.path.join(HERE, 'from-mathlib/lean-types.jsonl.gz')])
     ap.add_argument('-alignments', default=os.path.join(HERE, 'from-mathlib/alignments.tsv'))
     ap.add_argument('-o', default=os.path.join(HERE, 'from-mathlib/mathlib.jsonl'))
     opt = ap.parse_args()
@@ -181,7 +183,7 @@ def main():
     g = Grammar(root)
 
     table, lean, exported, mapped = symbol_table.load(opt.mi)
-    types = {d['lean']: d for f in opt.types for d in map(json.loads, open(f, encoding='utf-8'))}
+    types = {d['lean']: d for f in opt.types for d in map(json.loads, (gzip.open if f.endswith('.gz') else open)(f, 'rt', encoding='utf-8'))}
     base_path = os.path.join(root, 'share/baseconstants.dkgf')
     base = symbol_table.entries(base_path)
     base_types = {}
@@ -217,11 +219,11 @@ def main():
         concepts.append((c, n, suffix, e, f))
 
     mi_links = informath_links(opt.mi, root)
-    stats, out, skipped, mismatch = collections.Counter(), [], [], []
+    stats, out, skipped, untyped, mismatch = collections.Counter(), [], [], [], []
     for c, n, suffix, entry, file in concepts:
         t = types.get(n)
-        if not t:
-            skipped.append(c); continue
+        if not t or not t['kind']:      # unknown to the file of types, or to Mathlib
+            (skipped if t else untyped).append(c); continue
         variants, latex, examples = split_entry(entry), [], []
         verbal_src = [v for v in variants if v.startswith('"')]
         for v in variants:
@@ -299,6 +301,11 @@ def main():
     for k, v in stats.most_common():
         print('%6d %s' % (v, k), file=sys.stderr)
     print('not in this Mathlib (%d): %s' % (len(skipped), ' '.join(skipped)), file=sys.stderr)
+    if untyped:
+        print('WARNING: left out, as not in the file of Lean types, which needs an update (%d): %s' % (len(untyped), ' '.join(untyped)), file=sys.stderr)
+    lost = sorted(set(aligned) - {e['dk_name'] for e in out})
+    if lost:
+        print('WARNING: alignments without an entry; renamed constants? (%d): %s' % (len(lost), ' '.join(lost)), file=sys.stderr)
     print('English differs from the entry: %d' % len(mismatch), *mismatch[:40], sep='\n  ', file=sys.stderr)
 
 
