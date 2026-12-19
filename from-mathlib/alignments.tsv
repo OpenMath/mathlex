@@ -1,0 +1,1150 @@
+# Alignments of Mathlib constants (their Dedukti names) with Wikidata items and SMGloM (sTeX) symbols, read by scripts/from_mathlib.py.
+# Confidence: medium = the same concept, as far as Claude can tell; low = a more general, a more special or a related concept.
+# Not here: Mathlib's own @[wikidata] tags, which have priority and confidence high.  To be reviewed: edit or delete lines freely.
+# constant	database	target	confidence	source	label of the target	sTeX macro|signature
+Abelianization	wikidata	https://www.wikidata.org/wiki/Q318598	medium	chosen by Claude	abelianization	
+AbsConvex	wikidata	https://www.wikidata.org/wiki/Q332715	medium	found by label and checked by Claude	absolutely convex set	
+AbsoluteValue	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=absolute%20value	low	found by label and checked by Claude	absolute value	realabsval|i
+AbsoluteValue	wikidata	https://www.wikidata.org/wiki/Q120812	low	found by label and checked by Claude	absolute value	
+AbstractSimplicialComplex	wikidata	https://www.wikidata.org/wiki/Q4669959	medium	found by label and checked by Claude	abstract simplicial complex	
+AddCommGrpCat	wikidata	https://www.wikidata.org/wiki/Q1956793	medium	found by label and checked by Claude	category of abelian groups	
+AddGroup	wikidata	https://www.wikidata.org/wiki/Q4681347	low	found by label and checked by Claude	additive group	
+AddGroup__ResiduallyFinite	wikidata	https://www.wikidata.org/wiki/Q3777935	medium	found by label and checked by Claude	residually finite group	
+AddTorsor	wikidata	https://www.wikidata.org/wiki/Q382698	medium	MathGloss, checked by Claude	affine space	
+AdjoinRoot	wikidata	https://www.wikidata.org/wiki/Q2997763	medium	MathGloss, checked by Claude	rupture field	
+AffineIndependent	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=affinely-independent&s=affinely%20independent	medium	found by label and checked by Claude	affinely independent	|
+AffineMap	wikidata	https://www.wikidata.org/wiki/Q382497	medium	MathGloss, checked by Claude	affine transformation	
+Affine__Simplex	wikidata	https://www.wikidata.org/wiki/Q331350	medium	chosen by Claude	simplex	
+Affine__Simplex__centroid	wikidata	https://www.wikidata.org/wiki/Q511093	medium	found by label and checked by Claude	centroid	
+Affine__Simplex__median	wikidata	https://www.wikidata.org/wiki/Q235001	medium	found by label and checked by Claude	median	
+Affine__Triangle	stex	https://mathhub.info?a=smglom/geometry&p=mod&m=triangle&s=triangle	medium	found by label and checked by Claude	triangle	triangle|
+Affine__Triangle	wikidata	https://www.wikidata.org/wiki/Q19821	medium	chosen by Claude	triangle	
+AlgHom	wikidata	https://www.wikidata.org/wiki/Q3882299	medium	found by label and checked by Claude	algebra homomorphism	
+Algebra	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=algebra&s=algebra	low	found by label and checked by Claude	algebra	|
+Algebra	wikidata	https://www.wikidata.org/wiki/Q1000660	medium	found by label and checked by Claude	algebra over a field	
+Algebra__Extension__cotangentComplex	wikidata	https://www.wikidata.org/wiki/Q5175289	medium	found by label and checked by Claude	cotangent complex	
+Algebra__GrothendieckGroup	wikidata	https://www.wikidata.org/wiki/Q1128678	medium	found by label and checked by Claude	Grothendieck group	
+Algebra__IsAlgebraic	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=algebraicextension&s=algebraic	medium	found by label and checked by Claude	algebraic	|
+Algebra__IsAlgebraic	wikidata	https://www.wikidata.org/wiki/Q550791	medium	MathGloss, checked by Claude	algebraic extension	
+Algebra__IsSeparable	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=separableextension&s=separable%20extension	medium	found by label and checked by Claude	separable extension	|
+Algebra__IsSeparable	wikidata	https://www.wikidata.org/wiki/Q2264756	medium	chosen by Claude	separable extension	
+Algebra__PreSubmersivePresentation__jacobiMatrix	wikidata	https://www.wikidata.org/wiki/Q506041	medium	found by label and checked by Claude	Jacobian matrix	
+AlgebraicClosure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=algebraicclosure&s=algebraic%20closure	medium	found by label and checked by Claude	algebraic closure	|
+AlgebraicClosure	wikidata	https://www.wikidata.org/wiki/Q428290	medium	chosen by Claude	algebraic closure	
+AlgebraicGeometry__AlgebraicCycle__IsWeilDivisor	wikidata	https://www.wikidata.org/wiki/Q91783803	medium	found by label and checked by Claude	Weil divisor	
+AlgebraicGeometry__Flat	wikidata	https://www.wikidata.org/wiki/Q3324325	medium	found by label and checked by Claude	flat morphism	
+AlgebraicGeometry__IsAffine	wikidata	https://www.wikidata.org/wiki/Q91435997	medium	found by label and checked by Claude	affine scheme	
+AlgebraicGeometry__IsClosedImmersion	wikidata	https://www.wikidata.org/wiki/Q5135342	medium	found by label and checked by Claude	closed immersion	
+AlgebraicGeometry__IsFinite	wikidata	https://www.wikidata.org/wiki/Q2370289	medium	found by label and checked by Claude	finite morphism	
+AlgebraicGeometry__IsNoetherian	wikidata	https://www.wikidata.org/wiki/Q3475675	medium	found by label and checked by Claude	noetherian scheme	
+AlgebraicGeometry__LocallyRingedSpace	wikidata	https://www.wikidata.org/wiki/Q91438488	medium	found by label and checked by Claude	locally ringed space	
+AlgebraicGeometry__RingedSpace	wikidata	https://www.wikidata.org/wiki/Q168344	medium	found by label and checked by Claude	ringed space	
+AlgebraicGeometry__Scheme	wikidata	https://www.wikidata.org/wiki/Q1155772	medium	found by label and checked by Claude	scheme	
+AlgebraicGeometry__Scheme__OpenCover	wikidata	https://www.wikidata.org/wiki/Q41509136	medium	found by label and checked by Claude	open cover	
+AlgebraicIndependent	wikidata	https://www.wikidata.org/wiki/Q1495342	medium	chosen by Claude	algebraic independence	
+AnalyticAt	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=realanalytic&s=analytic	low	found by label and checked by Claude	analytic	|
+AnalyticAt	wikidata	https://www.wikidata.org/wiki/Q215084	medium	found by label and checked by Claude	analytic function	
+Antitone	stex	https://mathhub.info?a=smglom/sets&p=mod&m=indecreasing&s=decreasing	medium	found by label and checked by Claude	decreasing	|
+Antitone	wikidata	https://www.wikidata.org/wiki/Q194404	low	chosen by Claude	monotonic function	
+Archimedean	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=archimedeanproperty&s=Archimedean	medium	found by label and checked by Claude	Archimedean	|
+Archimedean	wikidata	https://www.wikidata.org/wiki/Q634579	medium	found by label and checked by Claude	Archimedean property	
+ArithmeticFunction	wikidata	https://www.wikidata.org/wiki/Q140744	medium	chosen by Claude	arithmetic function	
+ArithmeticFunction__vonMangoldt	wikidata	https://www.wikidata.org/wiki/Q282327	medium	chosen by Claude	Von Mangoldt function	
+BaireSpace	wikidata	https://www.wikidata.org/wiki/Q1150180	medium	found by label and checked by Claude	Baire space	
+Balanced	wikidata	https://www.wikidata.org/wiki/Q778785	medium	found by label and checked by Claude	balanced set	
+BddAbove	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=bounds&s=bounded%20above	medium	found by label and checked by Claude	bounded above	|
+BddBelow	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=bounds&s=bounded%20below	medium	found by label and checked by Claude	bounded below	|
+Bialgebra	wikidata	https://www.wikidata.org/wiki/Q494141	medium	found by label and checked by Claude	bialgebra	
+Bimod	wikidata	https://www.wikidata.org/wiki/Q2903821	medium	found by label and checked by Claude	bimodule	
+BinaryTree	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=nary-tree&s=binary%20tree	medium	found by label and checked by Claude	binary tree	|
+BinaryTree	wikidata	https://www.wikidata.org/wiki/Q380172	medium	found by label and checked by Claude	binary tree	
+BooleanAlgebra	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=Boolean-algebra&s=Boolean%20algebra	medium	found by label and checked by Claude	Boolean algebra	|
+BooleanAlgebra	wikidata	https://www.wikidata.org/wiki/Q4973304	medium	found by label and checked by Claude	Boolean algebra	
+BooleanRing	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=boolean-ring&s=Boolean%20ring	medium	found by label and checked by Claude	Boolean ring	boolring|
+BooleanRing	wikidata	https://www.wikidata.org/wiki/Q2634401	medium	found by label and checked by Claude	Boolean ring	
+Bornology__IsBounded	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=bounds&s=bounded	low	found by label and checked by Claude	bounded	|
+Bornology__IsBounded	wikidata	https://www.wikidata.org/wiki/Q726212	medium	found by label and checked by Claude	bounded set	
+BoundedVariationOn	wikidata	https://www.wikidata.org/wiki/Q829653	medium	found by label and checked by Claude	function of bounded variation	
+CStarAlgebra	wikidata	https://www.wikidata.org/wiki/Q263809	medium	chosen by Claude	C*-algebra	
+Cardinal__continuum	wikidata	https://www.wikidata.org/wiki/Q5165551	medium	found by label and checked by Claude	continuum	
+Cardinal__mk	wikidata	https://www.wikidata.org/wiki/Q4049983	low	chosen by Claude	cardinality	
+CategoryTheory__Abelian	wikidata	https://www.wikidata.org/wiki/Q318737	medium	found by label and checked by Claude	abelian category	
+CategoryTheory__Abelian__coimage	wikidata	https://www.wikidata.org/wiki/Q9388290	medium	found by label and checked by Claude	coimage	
+CategoryTheory__Adjunction	wikidata	https://www.wikidata.org/wiki/Q357858	medium	found by label and checked by Claude	adjoint functor	
+CategoryTheory__Aut	stex	https://mathhub.info?a=smglom/categories&p=mod&m=automorphism&s=automorphism	medium	found by label and checked by Claude	automorphism	|
+CategoryTheory__Aut	wikidata	https://www.wikidata.org/wiki/Q782566	medium	found by label and checked by Claude	automorphism	
+CategoryTheory__Bicategory	wikidata	https://www.wikidata.org/wiki/Q4903541	medium	found by label and checked by Claude	bicategory	
+CategoryTheory__BraidedCategory	wikidata	https://www.wikidata.org/wiki/Q2943034	medium	found by label and checked by Claude	braided monoidal category	
+CategoryTheory__CartesianMonoidalCategory	wikidata	https://www.wikidata.org/wiki/Q18205845	medium	found by label and checked by Claude	cartesian monoidal category	
+CategoryTheory__Category	stex	https://mathhub.info?a=smglom/categories&p=mod&m=category&s=category	medium	found by label and checked by Claude	category	|
+CategoryTheory__Category	wikidata	https://www.wikidata.org/wiki/Q719395	medium	found by label and checked by Claude	category	
+CategoryTheory__Comma	wikidata	https://www.wikidata.org/wiki/Q1780005	medium	found by label and checked by Claude	comma category	
+CategoryTheory__ConcreteCategory	wikidata	https://www.wikidata.org/wiki/Q1575634	medium	found by label and checked by Claude	concrete category	
+CategoryTheory__Discrete	wikidata	https://www.wikidata.org/wiki/Q1228851	medium	found by label and checked by Claude	discrete category	
+CategoryTheory__End	stex	https://mathhub.info?a=smglom/categories&p=mod&m=endomorphism&s=endomorphism	medium	found by label and checked by Claude	endomorphism	|
+CategoryTheory__End	wikidata	https://www.wikidata.org/wiki/Q1340800	medium	found by label and checked by Claude	endomorphism	
+CategoryTheory__Epi	stex	https://mathhub.info?a=smglom/categories&p=mod&m=monoepi&s=epic	medium	found by label and checked by Claude	epic	|
+CategoryTheory__Epi	wikidata	https://www.wikidata.org/wiki/Q1347208	medium	found by label and checked by Claude	epimorphism	
+CategoryTheory__Equivalence	wikidata	https://www.wikidata.org/wiki/Q1082992	medium	chosen by Claude	equivalence of categories	
+CategoryTheory__ExactFunctor	wikidata	https://www.wikidata.org/wiki/Q381725	medium	found by label and checked by Claude	exact functor	
+CategoryTheory__Functor	stex	https://mathhub.info?a=smglom/categories&p=mod&m=functor&s=functor	medium	found by label and checked by Claude	functor	|
+CategoryTheory__Functor	wikidata	https://www.wikidata.org/wiki/Q864475	medium	found by label and checked by Claude	functor	
+CategoryTheory__Functor__Additive	wikidata	https://www.wikidata.org/wiki/Q353285	medium	found by label and checked by Claude	additive functor	
+CategoryTheory__Functor__EssSurj	wikidata	https://www.wikidata.org/wiki/Q140283	medium	found by label and checked by Claude	essentially surjective functor	
+CategoryTheory__Functor__Faithful	wikidata	https://www.wikidata.org/wiki/Q12175350	medium	found by label and checked by Claude	faithful functor	
+CategoryTheory__Functor__Full	wikidata	https://www.wikidata.org/wiki/Q33059348	medium	found by label and checked by Claude	full functor	
+CategoryTheory__Functor__IsFibered	wikidata	https://www.wikidata.org/wiki/Q5446431	medium	found by label and checked by Claude	fibered category	
+CategoryTheory__Functor__IsLeftAdjoint	wikidata	https://www.wikidata.org/wiki/Q119692675	medium	found by label and checked by Claude	left adjoint	
+CategoryTheory__Functor__IsRepresentable	wikidata	https://www.wikidata.org/wiki/Q386320	medium	found by label and checked by Claude	representable functor	
+CategoryTheory__Functor__IsRightAdjoint	wikidata	https://www.wikidata.org/wiki/Q121546687	medium	found by label and checked by Claude	right adjoint	
+CategoryTheory__Functor__Monoidal	wikidata	https://www.wikidata.org/wiki/Q6901642	medium	found by label and checked by Claude	monoidal functor	
+CategoryTheory__GrothendieckTopology	wikidata	https://www.wikidata.org/wiki/Q1062242	medium	found by label and checked by Claude	Grothendieck topology	
+CategoryTheory__Groupoid	wikidata	https://www.wikidata.org/wiki/Q1196038	medium	found by label and checked by Claude	groupoid	
+CategoryTheory__Grp	wikidata	https://www.wikidata.org/wiki/Q765994	medium	found by label and checked by Claude	group object	
+CategoryTheory__Idempotents__Karoubi	wikidata	https://www.wikidata.org/wiki/Q3055409	medium	found by label and checked by Claude	Karoubi envelope	
+CategoryTheory__Injective	wikidata	https://www.wikidata.org/wiki/Q1625040	medium	chosen by Claude	injective object	
+CategoryTheory__InjectiveObject	wikidata	https://www.wikidata.org/wiki/Q1625040	medium	found by label and checked by Claude	injective object	
+CategoryTheory__IsAccessibleCategory	wikidata	https://www.wikidata.org/wiki/Q4672496	medium	found by label and checked by Claude	accessible category	
+CategoryTheory__IsCofiltered	wikidata	https://www.wikidata.org/wiki/Q120868055	medium	found by label and checked by Claude	cofiltered category	
+CategoryTheory__IsConnected	wikidata	https://www.wikidata.org/wiki/Q5161408	medium	found by label and checked by Claude	connected category	
+CategoryTheory__IsFiltered	wikidata	https://www.wikidata.org/wiki/Q5449247	medium	found by label and checked by Claude	filtered category	
+CategoryTheory__IsIsomorphic	stex	https://mathhub.info?a=smglom/categories&p=mod&m=isomorphism&s=isomorphic	medium	found by label and checked by Claude	isomorphic	isomorphic|a
+CategoryTheory__IsLocallyPresentable	wikidata	https://www.wikidata.org/wiki/Q123015498	medium	found by label and checked by Claude	locally presentable category	
+CategoryTheory__IsTriangulated	wikidata	https://www.wikidata.org/wiki/Q7840150	medium	found by label and checked by Claude	triangulated category	
+CategoryTheory__Iso	stex	https://mathhub.info?a=smglom/categories&p=mod&m=isomorphism&s=isomorphism	medium	found by label and checked by Claude	isomorphism	|
+CategoryTheory__Iso	wikidata	https://www.wikidata.org/wiki/Q189112	medium	found by label and checked by Claude	isomorphism	
+CategoryTheory__KleisliCat	wikidata	https://www.wikidata.org/wiki/Q1773982	medium	found by label and checked by Claude	Kleisli category	
+CategoryTheory__Limits__HasZeroObject	stex	https://mathhub.info?a=smglom/categories&p=mod&m=pointed-category&s=zero%20object	medium	found by label and checked by Claude	zero object	|
+CategoryTheory__Limits__biproduct	wikidata	https://www.wikidata.org/wiki/Q4915506	medium	found by label and checked by Claude	biproduct	
+CategoryTheory__Limits__coequalizer	wikidata	https://www.wikidata.org/wiki/Q5140810	medium	found by label and checked by Claude	coequalizer	
+CategoryTheory__Limits__cokernel	wikidata	https://www.wikidata.org/wiki/Q2156511	medium	found by label and checked by Claude	cokernel	
+CategoryTheory__Limits__colimit	wikidata	https://www.wikidata.org/wiki/Q111204834	medium	found by label and checked by Claude	colimit	
+CategoryTheory__Limits__coprod	wikidata	https://www.wikidata.org/wiki/Q692689	medium	chosen by Claude	coproduct	
+CategoryTheory__Limits__equalizer	wikidata	https://www.wikidata.org/wiki/Q1224487	medium	chosen by Claude	equaliser	
+CategoryTheory__Limits__image	wikidata	https://www.wikidata.org/wiki/Q860530	medium	chosen by Claude	image	
+CategoryTheory__Limits__kernel	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=kernel&s=kernel	low	found by label and checked by Claude	kernel	ker|i
+CategoryTheory__Limits__kernel	wikidata	https://www.wikidata.org/wiki/Q2920416	medium	found by label and checked by Claude	kernel	
+CategoryTheory__Limits__limit	wikidata	https://www.wikidata.org/wiki/Q1322614	medium	found by label and checked by Claude	limit	
+CategoryTheory__Limits__prod	wikidata	https://www.wikidata.org/wiki/Q919107	medium	chosen by Claude	product	
+CategoryTheory__Limits__pullback	stex	https://mathhub.info?a=smglom/categories&p=mod&m=cat-pullback&s=pullback	medium	found by label and checked by Claude	pullback	|
+CategoryTheory__Limits__pullback	wikidata	https://www.wikidata.org/wiki/Q1397439	medium	found by label and checked by Claude	pullback	
+CategoryTheory__Limits__pushout	stex	https://mathhub.info?a=smglom/categories&p=mod&m=cat-pushout&s=pushout	medium	found by label and checked by Claude	pushout	|
+CategoryTheory__Limits__pushout	wikidata	https://www.wikidata.org/wiki/Q1633079	medium	found by label and checked by Claude	pushout	
+CategoryTheory__LocallySmall	wikidata	https://www.wikidata.org/wiki/Q121771058	medium	found by label and checked by Claude	locally small category	
+CategoryTheory__Mon	wikidata	https://www.wikidata.org/wiki/Q2785361	medium	found by label and checked by Claude	monoid object	
+CategoryTheory__Monad	wikidata	https://www.wikidata.org/wiki/Q1630568	medium	found by label and checked by Claude	monad	
+CategoryTheory__Mono	stex	https://mathhub.info?a=smglom/categories&p=mod&m=monoepi&s=monic	medium	found by label and checked by Claude	monic	|
+CategoryTheory__Mono	wikidata	https://www.wikidata.org/wiki/Q1945067	medium	found by label and checked by Claude	monomorphism	
+CategoryTheory__MonoidalCategory	wikidata	https://www.wikidata.org/wiki/Q1945014	medium	found by label and checked by Claude	monoidal category	
+CategoryTheory__NatTrans	stex	https://mathhub.info?a=smglom/categories&p=mod&m=natural-transformation&s=natural%20transformation	medium	found by label and checked by Claude	natural transformation	|
+CategoryTheory__NatTrans	wikidata	https://www.wikidata.org/wiki/Q1442189	medium	found by label and checked by Claude	natural transformation	
+CategoryTheory__PreGaloisCategory__FiberFunctor	wikidata	https://www.wikidata.org/wiki/Q16897605	medium	found by label and checked by Claude	fiber functor	
+CategoryTheory__Preadditive	wikidata	https://www.wikidata.org/wiki/Q2099981	medium	found by label and checked by Claude	preadditive category	
+CategoryTheory__Presheaf__IsSheaf	wikidata	https://www.wikidata.org/wiki/Q595298	medium	found by label and checked by Claude	sheaf	
+CategoryTheory__Profunctor	wikidata	https://www.wikidata.org/wiki/Q7248328	medium	found by label and checked by Claude	profunctor	
+CategoryTheory__Projective	wikidata	https://www.wikidata.org/wiki/Q2112502	medium	chosen by Claude	projective object	
+CategoryTheory__RigidCategory	wikidata	https://www.wikidata.org/wiki/Q7333804	medium	found by label and checked by Claude	rigid category	
+CategoryTheory__ShortComplex__ShortExact	wikidata	https://www.wikidata.org/wiki/Q121145075	medium	found by label and checked by Claude	short exact sequence	
+CategoryTheory__Skeleton	wikidata	https://www.wikidata.org/wiki/Q2291918	medium	found by label and checked by Claude	skeleton	
+CategoryTheory__SpectralSequence	wikidata	https://www.wikidata.org/wiki/Q3503315	medium	found by label and checked by Claude	spectral sequence	
+CategoryTheory__SplitEpi	wikidata	https://www.wikidata.org/wiki/Q121773569	medium	found by label and checked by Claude	split epimorphism	
+CategoryTheory__SplitMono	wikidata	https://www.wikidata.org/wiki/Q121773562	medium	found by label and checked by Claude	split monomorphism	
+CategoryTheory__SplitMono__retraction	wikidata	https://www.wikidata.org/wiki/Q57605839	medium	found by label and checked by Claude	retraction	
+CategoryTheory__Subobject	wikidata	https://www.wikidata.org/wiki/Q2547089	medium	chosen by Claude	subobject	
+CategoryTheory__SymmetricCategory	wikidata	https://www.wikidata.org/wiki/Q17103860	medium	chosen by Claude	symmetric monoidal category	
+CategoryTheory__constantSheaf	wikidata	https://www.wikidata.org/wiki/Q5163667	medium	found by label and checked by Claude	constant sheaf	
+CauSeq	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=cauchysequence&s=Cauchy%20sequence	medium	found by label and checked by Claude	Cauchy sequence	|
+CauchySeq	wikidata	https://www.wikidata.org/wiki/Q217847	medium	MathGloss, checked by Claude	cauchy sequence	
+CharZero	wikidata	https://www.wikidata.org/wiki/Q836088	low	MathGloss, checked by Claude	characteristic	
+ClassGroup	wikidata	https://www.wikidata.org/wiki/Q912083	medium	found by label and checked by Claude	ideal class group	
+CliffordAlgebra	wikidata	https://www.wikidata.org/wiki/Q674689	medium	found by label and checked by Claude	Clifford algebra	
+ClosedSubgroup	wikidata	https://www.wikidata.org/wiki/Q78497118	medium	found by label and checked by Claude	closed subgroup	
+ClosureOperator	stex	https://mathhub.info?a=smglom/topology&p=mod&m=closure-operator&s=closure%20operator	low	found by label and checked by Claude	closure operator	Kuratowskiclosure|i
+ClosureOperator	wikidata	https://www.wikidata.org/wiki/Q10564851	medium	chosen by Claude	closure operator	
+Coalgebra	wikidata	https://www.wikidata.org/wiki/Q1777803	medium	found by label and checked by Claude	coalgebra	
+CochainComplex__HomComplex__Cocycle	wikidata	https://www.wikidata.org/wiki/Q5139921	medium	found by label and checked by Claude	cocycle	
+CochainComplex__mappingCone	wikidata	https://www.wikidata.org/wiki/Q306560	medium	found by label and checked by Claude	mapping cone	
+Collinear	stex	https://mathhub.info?a=smglom/geometry&p=mod&m=incidence-geometry&s=collinear	medium	found by label and checked by Claude	collinear	|
+Collinear	wikidata	https://www.wikidata.org/wiki/Q1419761	medium	chosen by Claude	collinearity	
+CommGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=cgroup&s=commutative%20group	medium	found by label and checked by Claude	commutative group	commgroup|
+CommGroup	wikidata	https://www.wikidata.org/wiki/Q181296	medium	found by label and checked by Claude	abelian group	
+CommMonoid	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=commutativemonoid&s=commutative%20monoid	medium	found by label and checked by Claude	commutative monoid	commmonoid|
+CommMonoid	wikidata	https://www.wikidata.org/wiki/Q19934355	medium	found by label and checked by Claude	commutative monoid	
+CommRing	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=commutativering&s=commutative%20ring	medium	found by label and checked by Claude	commutative ring	commring|
+CommRing	wikidata	https://www.wikidata.org/wiki/Q858656	medium	found by label and checked by Claude	commutative ring	
+CommSemigroup	wikidata	https://www.wikidata.org/wiki/Q27672715	medium	found by label and checked by Claude	commutative semigroup	
+CompactSpace	wikidata	https://www.wikidata.org/wiki/Q381892	medium	found by label and checked by Claude	compact space	
+ComplementedLattice	wikidata	https://www.wikidata.org/wiki/Q5156434	medium	found by label and checked by Claude	complemented lattice	
+CompleteBooleanAlgebra	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=complete-Boolean-algebra&s=complete%20Boolean%20algebra	medium	found by label and checked by Claude	complete Boolean algebra	|
+CompleteLattice	wikidata	https://www.wikidata.org/wiki/Q2362924	medium	found by label and checked by Claude	complete lattice	
+CompletePartialOrder	wikidata	https://www.wikidata.org/wiki/Q3082805	medium	found by label and checked by Claude	complete partial order	
+CompleteSpace	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=complete&s=complete%20space	medium	found by label and checked by Claude	complete space	|
+CompletelyDistribLattice	wikidata	https://www.wikidata.org/wiki/Q5156529	medium	found by label and checked by Claude	completely distributive lattice	
+Complex	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=complexnumbers&s=complex%20number	medium	found by label and checked by Claude	complex number	compnumber|ii
+Complex	wikidata	https://www.wikidata.org/wiki/Q11567	medium	found by label and checked by Claude	complex number	
+Complex__Gamma	wikidata	https://www.wikidata.org/wiki/Q190573	medium	chosen by Claude	gamma function	
+Complex__I	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=complexnumbers&s=imaginary%20unit	medium	chosen by Claude	imaginary unit	imagunit|
+Complex__I	wikidata	https://www.wikidata.org/wiki/Q193796	medium	chosen by Claude	imaginary unit	
+Complex__arg	wikidata	https://www.wikidata.org/wiki/Q1780131	medium	chosen by Claude	argument	
+Complex__im	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=complexnumbers&s=imaginary%20part	medium	chosen by Claude	imaginary part	imagpart|i
+Complex__re	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=complexnumbers&s=real%20part	medium	chosen by Claude	real part	realpart|i
+CompositionSeries	wikidata	https://www.wikidata.org/wiki/Q2525646	medium	found by label and checked by Claude	composition series	
+Computable	stex	https://mathhub.info?a=smglom/complexity&p=mod&m=computable-function&s=computable	medium	found by label and checked by Claude	computable	|
+ComputablePred	wikidata	https://www.wikidata.org/wiki/Q877945	medium	chosen by Claude	recursive set	
+Con	stex	https://mathhub.info?a=smglom/sets&p=mod&m=congruence&s=congruence%20relation	low	found by label and checked by Claude	congruence relation	|
+ConcaveOn	wikidata	https://www.wikidata.org/wiki/Q112180474	medium	found by label and checked by Claude	concave	
+ConjClasses	wikidata	https://www.wikidata.org/wiki/Q1353233	medium	MathGloss, checked by Claude	conjugacy class	
+ConnectedSpace	wikidata	https://www.wikidata.org/wiki/Q1491995	medium	chosen by Claude	connected space	
+ContDiff	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=nderivative&s=ncontdiff	medium	chosen by Claude	ncontdiff	|
+ContDiff	wikidata	https://www.wikidata.org/wiki/Q868473	low	chosen by Claude	smooth function	
+ContextFreeGrammar	wikidata	https://www.wikidata.org/wiki/Q338047	medium	chosen by Claude	context-free grammar	
+Continuous	stex	https://mathhub.info?a=smglom/topology&p=mod&m=continuous&s=continuous	medium	found by label and checked by Claude	continuous	|
+Continuous	wikidata	https://www.wikidata.org/wiki/Q170058	medium	found by label and checked by Claude	continuous function	
+ContinuousAt	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=metric-continuous&s=continuous%20at	medium	found by label and checked by Claude	continuous at	|
+ContinuousLinearMap__adjoint	wikidata	https://www.wikidata.org/wiki/Q1509647	medium	chosen by Claude	Hermitian adjoint	
+ContinuousMap	wikidata	https://www.wikidata.org/wiki/Q170058	medium	found by label and checked by Claude	continuous function	
+ContinuousMap__HomotopyEquiv	wikidata	https://www.wikidata.org/wiki/Q1626409	medium	chosen by Claude	homotopy equivalence	
+ContractibleSpace	wikidata	https://www.wikidata.org/wiki/Q230689	medium	found by label and checked by Claude	contractible space	
+Convex	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=convex&s=convex	medium	found by label and checked by Claude	convex	|
+Convex	wikidata	https://www.wikidata.org/wiki/Q193657	medium	MathGloss, checked by Claude	convex set	
+ConvexBody	wikidata	https://www.wikidata.org/wiki/Q5166516	medium	found by label and checked by Claude	convex body	
+ConvexCone	wikidata	https://www.wikidata.org/wiki/Q2256541	medium	found by label and checked by Claude	convex cone	
+ConvexOn	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=convex-function&s=convex%20function	medium	found by label and checked by Claude	convex function	|
+ConvexOn	wikidata	https://www.wikidata.org/wiki/Q319913	medium	MathGloss, checked by Claude	convex function	
+Countable	stex	https://mathhub.info?a=smglom/sets&p=mod&m=countable&s=countable	medium	found by label and checked by Claude	countable	|
+Countable	wikidata	https://www.wikidata.org/wiki/Q66707394	medium	found by label and checked by Claude	countable set	
+CountablyCompactSpace	wikidata	https://www.wikidata.org/wiki/Q859275	medium	found by label and checked by Claude	countably compact space	
+CovariantDerivative	wikidata	https://www.wikidata.org/wiki/Q2287715	medium	found by label and checked by Claude	covariant derivative	
+CuspForm	wikidata	https://www.wikidata.org/wiki/Q2400580	medium	chosen by Claude	cusp form	
+CyclotomicField	wikidata	https://www.wikidata.org/wiki/Q1554628	medium	found by label and checked by Claude	cyclotomic field	
+DedekindCut	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=Dedekind-cut&s=Dedekind%20cut	medium	found by label and checked by Claude	Dedekind cut	dedecut|ii
+Dense	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=dense&s=dense	medium	found by label and checked by Claude	dense	|
+Dense	wikidata	https://www.wikidata.org/wiki/Q673444	medium	found by label and checked by Claude	dense set	
+DenselyOrdered	wikidata	https://www.wikidata.org/wiki/Q194699	medium	found by label and checked by Claude	dense order	
+Derivation	wikidata	https://www.wikidata.org/wiki/Q451323	medium	found by label and checked by Claude	derivation	
+DerivedCategory	wikidata	https://www.wikidata.org/wiki/Q5262626	medium	found by label and checked by Claude	derived category	
+Diffeomorph	wikidata	https://www.wikidata.org/wiki/Q1058314	medium	found by label and checked by Claude	diffeomorphism	
+Differentiable	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=derivative&s=differentiable	medium	found by label and checked by Claude	differentiable	|
+Differentiable	wikidata	https://www.wikidata.org/wiki/Q783507	medium	MathGloss, checked by Claude	differentiable function	
+DifferentiableAt	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=derivative&s=differentiable	low	chosen by Claude	differentiable	|
+Digraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graph&s=directed%20graph	medium	found by label and checked by Claude	directed graph	|
+Digraph	wikidata	https://www.wikidata.org/wiki/Q1137726	medium	found by label and checked by Claude	directed graph	
+DihedralGroup	wikidata	https://www.wikidata.org/wiki/Q558339	medium	found by label and checked by Claude	dihedral group	
+DirectLimit	wikidata	https://www.wikidata.org/wiki/Q906015	medium	found by label and checked by Claude	direct limit	
+DirectSum	wikidata	https://www.wikidata.org/wiki/Q13582243	medium	chosen by Claude	direct sum	
+Directed	stex	https://mathhub.info?a=smglom/sets&p=mod&m=directedSet&s=directed%20set	low	found by label and checked by Claude	directed set	|
+DirichletCharacter__LFunction	wikidata	https://www.wikidata.org/wiki/Q2264419	medium	chosen by Claude	Dirichlet L-function	
+DiscreteTopology	stex	https://mathhub.info?a=smglom/topology&p=mod&m=discrete-topology&s=discrete%20topological%20space	medium	chosen by Claude	discrete topological space	discrtopspace|i
+DiscreteTopology	wikidata	https://www.wikidata.org/wiki/Q175116	medium	chosen by Claude	discrete space	
+Disjoint	stex	https://mathhub.info?a=smglom/sets&p=mod&m=disjoint&s=disjoint	medium	found by label and checked by Claude	disjoint	|
+Distrib	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=ringoid&s=distributive	medium	found by label and checked by Claude	distributive	|
+DistribLattice	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=distributive-lattice&s=distributive%20lattice	medium	found by label and checked by Claude	distributive lattice	|
+DistribLattice	wikidata	https://www.wikidata.org/wiki/Q2363730	medium	found by label and checked by Claude	distributive lattice	
+Distribution	wikidata	https://www.wikidata.org/wiki/Q865811	medium	found by label and checked by Claude	distribution	
+DivisionRing	wikidata	https://www.wikidata.org/wiki/Q650741	medium	found by label and checked by Claude	division ring	
+DivisionRing__structure	wikidata	https://www.wikidata.org/wiki/Q650741	medium	found by label and checked by Claude	division ring	
+ENNReal	wikidata	https://www.wikidata.org/wiki/Q2039387	low	chosen by Claude	extended real number line	
+EmptyCollection__emptyCollection	stex	https://mathhub.info?a=smglom/sets&p=mod&m=emptyset&s=empty%20set	medium	chosen by Claude	empty set	eset|
+EmptyCollection__emptyCollection	wikidata	https://www.wikidata.org/wiki/Q226183	medium	chosen by Claude	empty set	
+Eqt	stex	https://mathhub.info?a=smglom/mv&p=mod&m=equal&s=equal	medium	found by label and checked by Claude	equal	eq|a
+Eqt	wikidata	https://www.wikidata.org/wiki/Q842346	medium	chosen by Claude	equality	
+Equiv__Perm	stex	https://mathhub.info?a=smglom/sets&p=mod&m=permutation&s=permutation	medium	found by label and checked by Claude	permutation	|
+Equiv__Perm	wikidata	https://www.wikidata.org/wiki/Q161519	medium	found by label and checked by Claude	permutation	
+Equiv__Perm__sign	stex	https://mathhub.info?a=smglom/sets&p=mod&m=permutation-sign&s=sign	medium	chosen by Claude	sign	permsign|i
+Equiv__Perm__sign	wikidata	https://www.wikidata.org/wiki/Q7512811	medium	MathGloss, checked by Claude	signature	
+Equivalence	stex	https://mathhub.info?a=smglom/sets&p=mod&m=equivalence-relation&s=equivalence%20relation	medium	found by label and checked by Claude	equivalence relation	|
+Equivalence	wikidata	https://www.wikidata.org/wiki/Q130998	medium	found by label and checked by Claude	equivalence relation	
+EuclideanDomain	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=euclidean-domain&s=euclidean%20domain	medium	found by label and checked by Claude	euclidean domain	euclideandomain|
+EuclideanDomain	wikidata	https://www.wikidata.org/wiki/Q867345	medium	MathGloss, checked by Claude	Euclidean domain	
+EuclideanGeometry__OrthocentricSystem	wikidata	https://www.wikidata.org/wiki/Q897296	medium	found by label and checked by Claude	orthocentric system	
+EuclideanGeometry__Sphere	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=sphere&s=sphere	medium	found by label and checked by Claude	sphere	sphere|i
+EuclideanGeometry__inversion	wikidata	https://www.wikidata.org/wiki/Q2274405	medium	found by label and checked by Claude	inversion	
+ExteriorAlgebra	wikidata	https://www.wikidata.org/wiki/Q1196652	medium	found by label and checked by Claude	exterior algebra	
+ExtremallyDisconnected	wikidata	https://www.wikidata.org/wiki/Q1385462	medium	found by label and checked by Claude	extremally disconnected space	
+FiberBundle	wikidata	https://www.wikidata.org/wiki/Q1154996	medium	chosen by Claude	fiber bundle	
+Field	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=field&s=field	medium	found by label and checked by Claude	field	field|
+Field	wikidata	https://www.wikidata.org/wiki/Q190109	medium	MathGloss, checked by Claude	field	
+Field__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=field&s=field	medium	found by label and checked by Claude	field	field|
+Field__structure	wikidata	https://www.wikidata.org/wiki/Q190109	medium	found by label and checked by Claude	field	
+Filter	stex	https://mathhub.info?a=smglom/sets&p=mod&m=filter&s=filter	medium	found by label and checked by Claude	filter	filt|
+Filter	wikidata	https://www.wikidata.org/wiki/Q16545258	medium	found by label and checked by Claude	filter	
+Filter__liminf	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=limsupinf&s=limit%20inferior	medium	chosen by Claude	limit inferior	liminferior|bi
+Filter__liminf	wikidata	https://www.wikidata.org/wiki/Q1076611	low	chosen by Claude	limit inferior and limit superior	
+Filter__limsup	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=limsupinf&s=limit%20superior	medium	chosen by Claude	limit superior	limsuperior|bi
+Filter__limsup	wikidata	https://www.wikidata.org/wiki/Q1076611	low	chosen by Claude	limit inferior and limit superior	
+Finite	stex	https://mathhub.info?a=smglom/sets&p=mod&m=finite-cardinality&s=finite	medium	found by label and checked by Claude	finite	|
+Finite	wikidata	https://www.wikidata.org/wiki/Q272404	medium	found by label and checked by Claude	finite set	
+FiniteDimensional	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=dimension&s=finite%20dimensional	medium	found by label and checked by Claude	finite dimensional	|
+Finpartition	wikidata	https://www.wikidata.org/wiki/Q381060	medium	chosen by Claude	partition of a set	
+Finset	wikidata	https://www.wikidata.org/wiki/Q272404	medium	chosen by Claude	finite set	
+Finset__card	stex	https://mathhub.info?a=smglom/sets&p=mod&m=finite-cardinality&s=cardinality	medium	chosen by Claude	cardinality	card|i
+Finset__card	wikidata	https://www.wikidata.org/wiki/Q4049983	medium	chosen by Claude	cardinality	
+Finset__powerset	wikidata	https://www.wikidata.org/wiki/Q205170	medium	found by label and checked by Claude	power set	
+Finset__prod	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=sumprod&s=ProdInColl	low	chosen by Claude	ProdInColl	ProdInColl|ibii
+Finset__sum	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=sumprod&s=SumInColl	low	chosen by Claude	SumInColl	SumInColl|ibii
+Finset__sum	wikidata	https://www.wikidata.org/wiki/Q218005	medium	chosen by Claude	sum	
+Fintype__linearCombination	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=linear-combination&s=linear%20combination	medium	found by label and checked by Claude	linear combination	|
+FirstCountableTopology	wikidata	https://www.wikidata.org/wiki/Q926996	medium	found by label and checked by Claude	first-countable space	
+FirstOrder__Language__BoundedFormula__IsAtomic	stex	https://mathhub.info?a=smglom/logic&p=mod&m=atomic&s=atomic	medium	found by label and checked by Claude	atomic	|
+FirstOrder__Language__BoundedFormula__IsExistential	stex	https://mathhub.info?a=smglom/logic&p=mod&m=quantifier&s=existential	medium	found by label and checked by Claude	existential	|
+FirstOrder__Language__BoundedFormula__IsUniversal	stex	https://mathhub.info?a=smglom/logic&p=mod&m=quantifier&s=universal	medium	found by label and checked by Claude	universal	|
+FirstOrder__Language__DefinableSet	wikidata	https://www.wikidata.org/wiki/Q2895824	medium	found by label and checked by Claude	definable set	
+FirstOrder__Language__Formula	stex	https://mathhub.info?a=smglom/mv&p=mod&m=formula&s=formula	low	found by label and checked by Claude	formula	|
+FirstOrder__Language__Structure	wikidata	https://www.wikidata.org/wiki/Q1851710	medium	found by label and checked by Claude	structure (model theory)	
+FirstOrder__Language__Substructure	wikidata	https://www.wikidata.org/wiki/Q859254	medium	found by label and checked by Claude	substructure	
+FirstOrder__Language__Term	stex	https://mathhub.info?a=smglom/logic&p=mod&m=pl1&s=term	medium	found by label and checked by Claude	term	foterms|ii
+FirstOrder__Language__Theory	stex	https://mathhub.info?a=smglom/logic&p=mod&m=theory&s=theory	medium	found by label and checked by Claude	theory	theory|i
+FirstOrder__Language__Theory	wikidata	https://www.wikidata.org/wiki/Q10859910	medium	found by label and checked by Claude	theory	
+FirstOrder__Language__Theory__IsSatisfiable	stex	https://mathhub.info?a=smglom/logic&p=mod&m=satisfaction&s=satisfiable	medium	found by label and checked by Claude	satisfiable	|
+FirstOrder__Language__Theory__Model	stex	https://mathhub.info?a=smglom/logic&p=mod&m=model&s=model	medium	found by label and checked by Claude	model	model|
+Flag	wikidata	https://www.wikidata.org/wiki/Q8563541	medium	found by label and checked by Claude	flag	
+FormalGroup	wikidata	https://www.wikidata.org/wiki/Q5469970	medium	found by label and checked by Claude	formal group	
+FormalMultilinearSeries__radius	wikidata	https://www.wikidata.org/wiki/Q1428097	medium	MathGloss, checked by Claude	radius of convergence	
+FractionRing	wikidata	https://www.wikidata.org/wiki/Q774579	medium	chosen by Claude	field of fractions	
+FrechetUrysohnSpace	wikidata	https://www.wikidata.org/wiki/Q96378800	medium	found by label and checked by Claude	Fréchet–Urysohn space	
+FreeAbelianGroup	wikidata	https://www.wikidata.org/wiki/Q1454111	medium	found by label and checked by Claude	free abelian group	
+FreeAlgebra	wikidata	https://www.wikidata.org/wiki/Q5500180	medium	found by label and checked by Claude	free algebra	
+FreeGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=free-group&s=free%20group	medium	found by label and checked by Claude	free group	freegroup|
+FreeGroup	wikidata	https://www.wikidata.org/wiki/Q431078	medium	found by label and checked by Claude	free group	
+FreeLieAlgebra	wikidata	https://www.wikidata.org/wiki/Q5499906	medium	found by label and checked by Claude	free Lie algebra	
+FreeMonoid	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=free-monoid&s=free%20monoid	medium	found by label and checked by Claude	free monoid	freemonoid|i
+FreeMonoid	wikidata	https://www.wikidata.org/wiki/Q5500266	medium	found by label and checked by Claude	free monoid	
+Function__Bijective	stex	https://mathhub.info?a=smglom/sets&p=mod&m=bijective&s=bijective	medium	found by label and checked by Claude	bijective	|
+Function__Bijective	wikidata	https://www.wikidata.org/wiki/Q180907	medium	found by label and checked by Claude	bijection	
+Function__Injective	stex	https://mathhub.info?a=smglom/sets&p=mod&m=injective&s=injective	medium	found by label and checked by Claude	injective	|
+Function__Injective	wikidata	https://www.wikidata.org/wiki/Q182003	medium	found by label and checked by Claude	injection	
+Function__Involutive	wikidata	https://www.wikidata.org/wiki/Q846862	medium	chosen by Claude	involution	
+Function__IsConst	stex	https://mathhub.info?a=smglom/sets&p=mod&m=constant-function&s=constant	medium	found by label and checked by Claude	constant	const|i
+Function__LeftInverse	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=inverse&s=left%20inverse	medium	found by label and checked by Claude	left inverse	leftinv|iii
+Function__Periodic	wikidata	https://www.wikidata.org/wiki/Q184743	medium	chosen by Claude	periodic function	
+Function__RightInverse	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=inverse&s=right%20inverse	medium	found by label and checked by Claude	right inverse	rightinv|iii
+Function__Surjective	stex	https://mathhub.info?a=smglom/sets&p=mod&m=surjective&s=surjective	medium	found by label and checked by Claude	surjective	|
+Function__Surjective	wikidata	https://www.wikidata.org/wiki/Q229102	medium	found by label and checked by Claude	surjective function	
+Function__comp	stex	https://mathhub.info?a=smglom/sets&p=mod&m=relation-composition&s=composition	low	found by label and checked by Claude	composition	compose|a
+Function__comp	wikidata	https://www.wikidata.org/wiki/Q244761	medium	chosen by Claude	function composition	
+Function__fixedPoints	wikidata	https://www.wikidata.org/wiki/Q217608	medium	chosen by Claude	fixed point	
+Function__graph	stex	https://mathhub.info?a=smglom/sets&p=mod&m=graphoffunction&s=graph	medium	found by label and checked by Claude	graph	|
+Function__graph	wikidata	https://www.wikidata.org/wiki/Q182598	medium	found by label and checked by Claude	graph of a function	
+Function__invFun	wikidata	https://www.wikidata.org/wiki/Q191884	medium	chosen by Claude	inverse function	
+Function__support	stex	https://mathhub.info?a=smglom/sets&p=mod&m=set-theoretic-support&s=support	medium	found by label and checked by Claude	support	stsupport|i
+Function__support	wikidata	https://www.wikidata.org/wiki/Q1136376	medium	chosen by Claude	support	
+FundamentalGroup	stex	https://mathhub.info?a=smglom/topology&p=mod&m=fundamental-group&s=fundamental%20group	medium	found by label and checked by Claude	fundamental group	fundgroup|ii
+FundamentalGroup	wikidata	https://www.wikidata.org/wiki/Q662830	medium	found by label and checked by Claude	fundamental group	
+FundamentalGroupoid	wikidata	https://www.wikidata.org/wiki/Q85174068	medium	found by label and checked by Claude	fundamental groupoid	
+GCDMonoid__gcd	wikidata	https://www.wikidata.org/wiki/Q131752	medium	MathGloss, checked by Claude	greatest common divisor	
+GCDMonoid__lcm	wikidata	https://www.wikidata.org/wiki/Q102761	medium	MathGloss, checked by Claude	least common multiple	
+GaloisConnection	wikidata	https://www.wikidata.org/wiki/Q1491747	medium	chosen by Claude	Galois connection	
+GaussianInt	wikidata	https://www.wikidata.org/wiki/Q724975	medium	found by label and checked by Claude	Gaussian integer	
+Geometry__SimplicialComplex	wikidata	https://www.wikidata.org/wiki/Q994399	medium	found by label and checked by Claude	simplicial complex	
+Geq	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=greater%20than%20or%20equal	low	found by label and checked by Claude	greater than or equal	realmethan|ai
+GradedLieAlgebra	wikidata	https://www.wikidata.org/wiki/Q3611543	medium	found by label and checked by Claude	graded Lie algebra	
+Graph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=multigraph&s=multigraph	medium	found by label and checked by Claude	multigraph	|
+Graph	wikidata	https://www.wikidata.org/wiki/Q2642629	low	found by label and checked by Claude	loopless multigraph	
+Group	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=group&s=group	medium	found by label and checked by Claude	group	group|
+Group	wikidata	https://www.wikidata.org/wiki/Q83478	medium	MathGloss, checked by Claude	group	
+GroupExtension	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=subgroup&s=group%20extension	medium	found by label and checked by Claude	group extension	|
+GroupExtension	wikidata	https://www.wikidata.org/wiki/Q3041173	medium	found by label and checked by Claude	group extension	
+Group__FG	wikidata	https://www.wikidata.org/wiki/Q21083858	medium	found by label and checked by Claude	finitely generated group	
+Group__IsNilpotent	wikidata	https://www.wikidata.org/wiki/Q1755242	medium	found by label and checked by Claude	nilpotent group	
+Group__IsPerfect	wikidata	https://www.wikidata.org/wiki/Q1571290	medium	found by label and checked by Claude	perfect group	
+Group__IsSolvable	wikidata	https://www.wikidata.org/wiki/Q759832	medium	found by label and checked by Claude	solvable group	
+Group__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=group&s=group	medium	found by label and checked by Claude	group	group|
+Group__structure	wikidata	https://www.wikidata.org/wiki/Q83478	medium	found by label and checked by Claude	group	
+GrpCat	wikidata	https://www.wikidata.org/wiki/Q3912012	medium	found by label and checked by Claude	category of groups	
+Gt	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=greater%20than	low	found by label and checked by Claude	greater than	realmorethan|ai
+HMod__hMod	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=intarith&s=modulus	low	chosen by Claude	modulus	intmod|ii
+HMod__hMod	wikidata	https://www.wikidata.org/wiki/Q1799665	medium	chosen by Claude	modulo operation	
+HahnSeries	wikidata	https://www.wikidata.org/wiki/Q5638887	medium	chosen by Claude	Hahn series	
+HasQuotient__Quotient	stex	https://mathhub.info?a=smglom/sets&p=mod&m=quotientset&s=quotient%20set	low	chosen by Claude	quotient set	quotientset|ii
+HasQuotient__Quotient	wikidata	https://www.wikidata.org/wiki/Q3966112	low	chosen by Claude	quotient set	
+HasSSubset__SSubset	stex	https://mathhub.info?a=smglom/sets&p=mod&m=subsupset&s=proper%20subset	medium	found by label and checked by Claude	proper subset	sset|ii
+HasSSubset__SSubset	wikidata	https://www.wikidata.org/wiki/Q59489332	medium	found by label and checked by Claude	proper subset	
+HasSum	wikidata	https://www.wikidata.org/wiki/Q170198	low	chosen by Claude	series	
+HeytingAlgebra	wikidata	https://www.wikidata.org/wiki/Q1617044	medium	found by label and checked by Claude	Heyting algebra	
+HilbertBasis	wikidata	https://www.wikidata.org/wiki/Q2365325	medium	chosen by Claude	orthonormal basis	
+HilbertSpace	stex	https://mathhub.info?a=smglom/functional-analysis&p=mod&m=Hilbert-space&s=Hilbert%20space	medium	found by label and checked by Claude	Hilbert space	|
+HilbertSpace	wikidata	https://www.wikidata.org/wiki/Q190056	medium	found by label and checked by Claude	Hilbert space	
+Homeomorph	stex	https://mathhub.info?a=smglom/topology&p=mod&m=homeomorphism&s=homeomorphism	medium	found by label and checked by Claude	homeomorphism	|
+Homeomorph	wikidata	https://www.wikidata.org/wiki/Q202906	medium	found by label and checked by Claude	homeomorphism	
+HomotopicalAlgebra__Cofibration	wikidata	https://www.wikidata.org/wiki/Q1048949	medium	found by label and checked by Claude	cofibration	
+HomotopicalAlgebra__Fibration	wikidata	https://www.wikidata.org/wiki/Q493941	medium	found by label and checked by Claude	fibration	
+HomotopicalAlgebra__ModelCategory	wikidata	https://www.wikidata.org/wiki/Q1941896	medium	found by label and checked by Claude	model category	
+Homotopy	stex	https://mathhub.info?a=smglom/topology&p=mod&m=homotopic&s=homotopy	medium	found by label and checked by Claude	homotopy	|
+Homotopy	wikidata	https://www.wikidata.org/wiki/Q746083	medium	found by label and checked by Claude	homotopy	
+HomotopyCategory	wikidata	https://www.wikidata.org/wiki/Q14775269	medium	found by label and checked by Claude	homotopy category	
+HomotopyEquiv	wikidata	https://www.wikidata.org/wiki/Q1626409	medium	found by label and checked by Claude	homotopy equivalence	
+HomotopyGroup	wikidata	https://www.wikidata.org/wiki/Q1626416	medium	found by label and checked by Claude	homotopy group	
+HopfAlgebra	wikidata	https://www.wikidata.org/wiki/Q1627597	medium	found by label and checked by Claude	Hopf algebra	
+Ideal	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=ideal&s=ideal	medium	found by label and checked by Claude	ideal	|
+Ideal	wikidata	https://www.wikidata.org/wiki/Q44649	medium	found by label and checked by Claude	ideal	
+Ideal__FG	wikidata	https://www.wikidata.org/wiki/Q4230787	medium	found by label and checked by Claude	finitely generated ideal	
+Ideal__IsMaximal	wikidata	https://www.wikidata.org/wiki/Q1203540	medium	MathGloss, checked by Claude	maximal ideal	
+Ideal__IsPrime	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=prime-ideal&s=prime%20ideal	medium	found by label and checked by Claude	prime ideal	|
+Ideal__IsPrime	wikidata	https://www.wikidata.org/wiki/Q863912	medium	MathGloss, checked by Claude	prime ideal	
+Ideal__IsTwoSided	wikidata	https://www.wikidata.org/wiki/Q91666887	medium	found by label and checked by Claude	two-sided ideal	
+Ideal__jacobson	wikidata	https://www.wikidata.org/wiki/Q1677769	medium	chosen by Claude	Jacobson radical	
+Ideal__radical	wikidata	https://www.wikidata.org/wiki/Q1199022	medium	chosen by Claude	radical of an ideal	
+IndiscreteTopology	stex	https://mathhub.info?a=smglom/topology&p=mod&m=trivial-topology&s=indiscrete%20space	medium	found by label and checked by Claude	indiscrete space	indiscrspace|i
+Infinite	stex	https://mathhub.info?a=smglom/sets&p=mod&m=finite-cardinality&s=infinite	medium	found by label and checked by Claude	infinite	|
+Infinite	wikidata	https://www.wikidata.org/wiki/Q205140	medium	found by label and checked by Claude	infinite set	
+InnerProductGeometry__angle	stex	https://mathhub.info?a=smglom/geometry&p=mod&m=angle&s=angle	medium	found by label and checked by Claude	angle	geoangle|iii
+InnerProductGeometry__angle	wikidata	https://www.wikidata.org/wiki/Q11352	medium	found by label and checked by Claude	angle	
+InnerProductSpace	stex	https://mathhub.info?a=smglom/functional-analysis&p=mod&m=inner-product-space&s=inner%20product%20space	medium	found by label and checked by Claude	inner product space	innerproductspace|
+InnerProductSpace	wikidata	https://www.wikidata.org/wiki/Q214159	medium	found by label and checked by Claude	inner product space	
+InnerProductSpace__HarmonicAt	wikidata	https://www.wikidata.org/wiki/Q599027	medium	found by label and checked by Claude	harmonic function	
+Int	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=integernumbers&s=integer	medium	found by label and checked by Claude	integer	IntegerNumbers|
+Int	wikidata	https://www.wikidata.org/wiki/Q12503	medium	found by label and checked by Claude	integer	
+Int__ModEq	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=congruence&s=congruent%20modulo	medium	chosen by Claude	congruent modulo	congmod|ai
+Int__ceil	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=ceilingfloor&s=ceiling	medium	chosen by Claude	ceiling	ceiling|i
+Int__ceil	wikidata	https://www.wikidata.org/wiki/Q215193	low	chosen by Claude	floor and ceiling functions	
+Int__floor	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=ceilingfloor&s=floor	medium	found by label and checked by Claude	floor	floor|i
+Int__floor	wikidata	https://www.wikidata.org/wiki/Q215193	medium	chosen by Claude	floor and ceiling functions	
+Int__gcd	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=greatestcommondivisor&s=gcd	medium	found by label and checked by Claude	gcd	greatestcommondivisor|a
+Int__natAbs	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=intarith&s=absolute%20value	medium	found by label and checked by Claude	absolute value	intabsval|i
+Inter__inter	stex	https://mathhub.info?a=smglom/sets&p=mod&m=intersection&s=intersection	medium	found by label and checked by Claude	intersection	intersect|a
+Inter__inter	wikidata	https://www.wikidata.org/wiki/Q185837	medium	found by label and checked by Claude	intersection	
+Interval	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=interval&s=closed%20interval	medium	found by label and checked by Claude	closed interval	ccinterval|ii
+Interval	wikidata	https://www.wikidata.org/wiki/Q78240777	medium	found by label and checked by Claude	closed interval	
+Invertible	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=inverse&s=invertible	medium	found by label and checked by Claude	invertible	|
+Invertible	wikidata	https://www.wikidata.org/wiki/Q118084	medium	MathGloss, checked by Claude	unit	
+Irrational	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=irrationalnumber&s=irrational%20number	medium	found by label and checked by Claude	irrational number	|
+Irreducible	wikidata	https://www.wikidata.org/wiki/Q2989575	medium	MathGloss, checked by Claude	irreducible element	
+IsAbsoluteValue	wikidata	https://www.wikidata.org/wiki/Q120812	medium	found by label and checked by Claude	absolute value	
+IsAlgClosed	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=algebraicallyclosedfield&s=algebraically%20closed	medium	found by label and checked by Claude	algebraically closed	|
+IsAlgClosed	wikidata	https://www.wikidata.org/wiki/Q1047547	medium	MathGloss, checked by Claude	algebraically closed field	
+IsAlgebraic	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=algebraic&s=algebraic	medium	found by label and checked by Claude	algebraic	|
+IsAlgebraic	wikidata	https://www.wikidata.org/wiki/Q162608	medium	MathGloss, checked by Claude	algebraic element	
+IsAntichain	wikidata	https://www.wikidata.org/wiki/Q431937	medium	found by label and checked by Claude	antichain	
+IsArtinianRing	wikidata	https://www.wikidata.org/wiki/Q713084	medium	found by label and checked by Claude	artinian ring	
+IsBot	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=bounded-lattice&s=bottom	medium	found by label and checked by Claude	bottom	latticebottom|
+IsCancelMulZero	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=cancellativemagma&s=cancellative	low	found by label and checked by Claude	cancellative	|
+IsChain	stex	https://mathhub.info?a=smglom/sets&p=mod&m=linear-order&s=chain	medium	found by label and checked by Claude	chain	|
+IsChain	wikidata	https://www.wikidata.org/wiki/Q53710222	medium	found by label and checked by Claude	chain	
+IsClopen	stex	https://mathhub.info?a=smglom/topology&p=mod&m=open-set-topology&s=clopen	medium	found by label and checked by Claude	clopen	|
+IsClopen	wikidata	https://www.wikidata.org/wiki/Q320369	medium	found by label and checked by Claude	clopen set	
+IsClosed	stex	https://mathhub.info?a=smglom/topology&p=mod&m=open-set-topology&s=closed	medium	found by label and checked by Claude	closed	|
+IsClosed	wikidata	https://www.wikidata.org/wiki/Q320357	medium	found by label and checked by Claude	closed set	
+IsCofinal	stex	https://mathhub.info?a=smglom/sets&p=mod&m=cofinal&s=cofinal	medium	found by label and checked by Claude	cofinal	|
+IsCompact	stex	https://mathhub.info?a=smglom/topology&p=mod&m=compact&s=compact	medium	found by label and checked by Claude	compact	|
+IsCompact	wikidata	https://www.wikidata.org/wiki/Q381892	medium	found by label and checked by Claude	compact space	
+IsCompactOperator	wikidata	https://www.wikidata.org/wiki/Q1780743	medium	found by label and checked by Claude	compact operator	
+IsComplemented	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=complemented-lattice&s=complemented	medium	found by label and checked by Claude	complemented	|
+IsComplete	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=complete&s=complete	medium	found by label and checked by Claude	complete	|
+IsConj	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=conjugation&s=conjugate	medium	found by label and checked by Claude	conjugate	|
+IsConnected	stex	https://mathhub.info?a=smglom/topology&p=mod&m=disconnectedspace&s=connected	medium	found by label and checked by Claude	connected	|
+IsConnected	wikidata	https://www.wikidata.org/wiki/Q1491995	medium	found by label and checked by Claude	connected space	
+IsCoprime	stex	https://mathhub.info?a=smglom/primes&p=mod&m=coprime&s=coprime	low	found by label and checked by Claude	coprime	coprime|a
+IsCoprime	wikidata	https://www.wikidata.org/wiki/Q104752	low	found by label and checked by Claude	coprime integers	
+IsCountablyCompact	wikidata	https://www.wikidata.org/wiki/Q859275	medium	found by label and checked by Claude	countably compact space	
+IsCoveringMap	wikidata	https://www.wikidata.org/wiki/Q332648	medium	found by label and checked by Claude	covering space	
+IsCoxeterGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=coxetergroup&s=Coxeter%20group	medium	found by label and checked by Claude	Coxeter group	|
+IsCoxeterGroup	wikidata	https://www.wikidata.org/wiki/Q7874246	medium	chosen by Claude	Coxeter group	
+IsCyclic	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=cyclic-group&s=cyclic%20group	medium	found by label and checked by Claude	cyclic group	|
+IsCyclic	wikidata	https://www.wikidata.org/wiki/Q245462	medium	MathGloss, checked by Claude	cyclic group	
+IsDedekindDomain	wikidata	https://www.wikidata.org/wiki/Q254347	medium	chosen by Claude	Dedekind domain	
+IsDirected	stex	https://mathhub.info?a=smglom/sets&p=mod&m=directedSet&s=directed%20set	medium	found by label and checked by Claude	directed set	|
+IsDiscrete	stex	https://mathhub.info?a=smglom/topology&p=mod&m=discrete-topology&s=discrete%20topological%20space	low	found by label and checked by Claude	discrete topological space	discrtopspace|i
+IsDiscrete	wikidata	https://www.wikidata.org/wiki/Q175116	low	found by label and checked by Claude	discrete space	
+IsDiscreteValuationRing	wikidata	https://www.wikidata.org/wiki/Q986694	medium	found by label and checked by Claude	discrete valuation ring	
+IsDomain	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=integral-domain&s=integral%20domain	medium	found by label and checked by Claude	integral domain	integraldomain|
+IsDomain	wikidata	https://www.wikidata.org/wiki/Q628792	medium	found by label and checked by Claude	integral domain	
+IsEmpty	stex	https://mathhub.info?a=smglom/sets&p=mod&m=emptyset&s=empty	medium	found by label and checked by Claude	empty	|
+IsEmpty	wikidata	https://www.wikidata.org/wiki/Q226183	medium	found by label and checked by Claude	empty set	
+IsField	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=field&s=field	medium	found by label and checked by Claude	field	field|
+IsFractionRing	wikidata	https://www.wikidata.org/wiki/Q774579	medium	chosen by Claude	field of fractions	
+IsFreeGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=free-group&s=free%20group	medium	found by label and checked by Claude	free group	freegroup|
+IsFreeGroup	wikidata	https://www.wikidata.org/wiki/Q431078	medium	found by label and checked by Claude	free group	
+IsGLB	wikidata	https://www.wikidata.org/wiki/Q17502105	low	chosen by Claude	infimum and supremum	
+IsGalois	wikidata	https://www.wikidata.org/wiki/Q2020004	medium	chosen by Claude	Galois extension	
+IsGaloisGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=galoisgroup&s=Galois%20group	medium	found by label and checked by Claude	Galois group	galoisgroup|ii
+IsGaloisGroup	wikidata	https://www.wikidata.org/wiki/Q730384	medium	found by label and checked by Claude	Galois group	
+IsIdempotentElem	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=idempotent&s=idempotent	medium	found by label and checked by Claude	idempotent	|
+IsIdempotentElem	wikidata	https://www.wikidata.org/wiki/Q2243424	medium	found by label and checked by Claude	idempotent element	
+IsIntegral	wikidata	https://www.wikidata.org/wiki/Q1493740	medium	found by label and checked by Claude	integral element	
+IsIntegrallyClosed	wikidata	https://www.wikidata.org/wiki/Q2851427	medium	chosen by Claude	integrally closed domain	
+IsJacobsonRing	wikidata	https://www.wikidata.org/wiki/Q2620920	medium	found by label and checked by Claude	Jacobson ring	
+IsLUB	wikidata	https://www.wikidata.org/wiki/Q215071	medium	chosen by Claude	supremum	
+IsLocalHomeomorph	stex	https://mathhub.info?a=smglom/topology&p=mod&m=localhomeomorphisms&s=local%20homeomorphism	medium	found by label and checked by Claude	local homeomorphism	|
+IsLocalHomeomorph	wikidata	https://www.wikidata.org/wiki/Q1052761	medium	found by label and checked by Claude	local homeomorphism	
+IsLocalMax	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=local-extremum&s=local%20maximum	medium	found by label and checked by Claude	local maximum	|
+IsLocalMax	wikidata	https://www.wikidata.org/wiki/Q91052280	medium	found by label and checked by Claude	local maximum	
+IsLocalMin	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=local-extremum&s=local%20minimum	medium	found by label and checked by Claude	local minimum	|
+IsLocalMin	wikidata	https://www.wikidata.org/wiki/Q91052291	medium	found by label and checked by Claude	local minimum	
+IsLocalRing	wikidata	https://www.wikidata.org/wiki/Q1142704	medium	found by label and checked by Claude	local ring	
+IsLocalRing__ResidueField	wikidata	https://www.wikidata.org/wiki/Q7315530	medium	found by label and checked by Claude	residue field	
+IsLocalization	wikidata	https://www.wikidata.org/wiki/Q289093	medium	chosen by Claude	localization of a ring	
+IsLocallyConstant	wikidata	https://www.wikidata.org/wiki/Q1762213	medium	found by label and checked by Claude	locally constant function	
+IsLowerSet	stex	https://mathhub.info?a=smglom/sets&p=mod&m=updownset&s=downset	medium	found by label and checked by Claude	downset	|
+IsLowerSet	wikidata	https://www.wikidata.org/wiki/Q120868099	medium	found by label and checked by Claude	lower set	
+IsManifold	wikidata	https://www.wikidata.org/wiki/Q3552958	medium	chosen by Claude	differentiable manifold	
+IsMeagre	wikidata	https://www.wikidata.org/wiki/Q1747745	medium	found by label and checked by Claude	meagre set	
+IsModularLattice	wikidata	https://www.wikidata.org/wiki/Q1538614	medium	found by label and checked by Claude	modular lattice	
+IsNilpotent	wikidata	https://www.wikidata.org/wiki/Q840023	medium	found by label and checked by Claude	nilpotent element	
+IsNoetherian	wikidata	https://www.wikidata.org/wiki/Q2444982	medium	found by label and checked by Claude	Noetherian module	
+IsNoetherianRing	wikidata	https://www.wikidata.org/wiki/Q582271	medium	found by label and checked by Claude	noetherian ring	
+IsOpen	stex	https://mathhub.info?a=smglom/topology&p=mod&m=open-set-topology&s=open	medium	found by label and checked by Claude	open	|
+IsOpen	wikidata	https://www.wikidata.org/wiki/Q213363	medium	found by label and checked by Claude	open set	
+IsOrderedMonoid	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=ordered-magma&s=ordered%20monoid	medium	found by label and checked by Claude	ordered monoid	omonoid|
+IsPGroup	wikidata	https://www.wikidata.org/wiki/Q286972	medium	found by label and checked by Claude	𝑝-group	
+IsPartialOrder	stex	https://mathhub.info?a=smglom/sets&p=mod&m=partial-order&s=partial%20ordering	medium	found by label and checked by Claude	partial ordering	|
+IsPartialOrder	wikidata	https://www.wikidata.org/wiki/Q1069998	medium	found by label and checked by Claude	partial order	
+IsPreconnected	wikidata	https://www.wikidata.org/wiki/Q1491995	low	chosen by Claude	connected space	
+IsPreorder	stex	https://mathhub.info?a=smglom/sets&p=mod&m=preorder&s=preorder	medium	found by label and checked by Claude	preorder	|
+IsPreorder	wikidata	https://www.wikidata.org/wiki/Q1425985	medium	found by label and checked by Claude	preorder	
+IsPrimePow	stex	https://mathhub.info?a=smglom/primes&p=mod&m=primepower&s=prime%20power	medium	found by label and checked by Claude	prime power	|
+IsPrimePow	wikidata	https://www.wikidata.org/wiki/Q1667469	medium	found by label and checked by Claude	prime power	
+IsPrincipalIdealRing	wikidata	https://www.wikidata.org/wiki/Q2905043	medium	found by label and checked by Claude	principal ideal ring	
+IsProperMap	wikidata	https://www.wikidata.org/wiki/Q1090009	medium	chosen by Claude	proper map	
+IsQuantale	wikidata	https://www.wikidata.org/wiki/Q7268888	medium	found by label and checked by Claude	quantale	
+IsSelfAdjoint	wikidata	https://www.wikidata.org/wiki/Q7448009	medium	found by label and checked by Claude	self-adjoint	
+IsSemisimpleRing	wikidata	https://www.wikidata.org/wiki/Q18192466	medium	found by label and checked by Claude	semisimple ring	
+IsSimpleGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=simple-group&s=simple%20group	medium	found by label and checked by Claude	simple group	|
+IsSimpleGroup	wikidata	https://www.wikidata.org/wiki/Q571124	medium	found by label and checked by Claude	simple group	
+IsSimpleModule	wikidata	https://www.wikidata.org/wiki/Q956233	medium	found by label and checked by Claude	simple module	
+IsSimpleRing	wikidata	https://www.wikidata.org/wiki/Q2326800	medium	found by label and checked by Claude	simple ring	
+IsSimplyConnected	wikidata	https://www.wikidata.org/wiki/Q912058	medium	found by label and checked by Claude	simply connected space	
+IsSymmetricAlgebra	wikidata	https://www.wikidata.org/wiki/Q1052674	medium	found by label and checked by Claude	symmetric algebra	
+IsTensorProduct	wikidata	https://www.wikidata.org/wiki/Q1163016	medium	found by label and checked by Claude	tensor product	
+IsTop	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=bounded-lattice&s=top	medium	found by label and checked by Claude	top	latticetop|
+IsTopologicalGroup	stex	https://mathhub.info?a=smglom/topology&p=mod&m=topologicalgroup&s=topological%20group	medium	found by label and checked by Claude	topological group	topgroup|
+IsTopologicalGroup	wikidata	https://www.wikidata.org/wiki/Q1046291	medium	found by label and checked by Claude	topological group	
+IsTopologicalRing	wikidata	https://www.wikidata.org/wiki/Q922339	medium	found by label and checked by Claude	topological ring	
+IsTotallyDisconnected	stex	https://mathhub.info?a=smglom/topology&p=mod&m=totallydisconnectedspace&s=totally%20disconnected	medium	found by label and checked by Claude	totally disconnected	totallydisconnected|
+IsTotallyDisconnected	wikidata	https://www.wikidata.org/wiki/Q1544261	medium	found by label and checked by Claude	totally disconnected space	
+IsTrans	stex	https://mathhub.info?a=smglom/sets&p=mod&m=transitive&s=transitive	medium	found by label and checked by Claude	transitive	|
+IsTrans	wikidata	https://www.wikidata.org/wiki/Q64861	medium	found by label and checked by Claude	transitive relation	
+IsTranscendenceBasis	wikidata	https://www.wikidata.org/wiki/Q91330006	medium	found by label and checked by Claude	transcendence basis	
+IsUltrametricDist	wikidata	https://www.wikidata.org/wiki/Q1897429	medium	found by label and checked by Claude	ultrametric space	
+IsUnit	wikidata	https://www.wikidata.org/wiki/Q118084	medium	found by label and checked by Claude	unit	
+IsUnital	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=unital&s=unital	medium	found by label and checked by Claude	unital	unital|
+IsUpperSet	stex	https://mathhub.info?a=smglom/sets&p=mod&m=updownset&s=upset	medium	found by label and checked by Claude	upset	|
+IsUpperSet	wikidata	https://www.wikidata.org/wiki/Q2528262	medium	found by label and checked by Claude	upper set	
+IsWellOrder	stex	https://mathhub.info?a=smglom/sets&p=mod&m=well-order&s=well-order	medium	found by label and checked by Claude	well-order	|
+IsZLattice	wikidata	https://www.wikidata.org/wiki/Q1096885	medium	found by label and checked by Claude	lattice	
+Isometry	wikidata	https://www.wikidata.org/wiki/Q740207	medium	found by label and checked by Claude	isometry	
+KleeneAlgebra	wikidata	https://www.wikidata.org/wiki/Q2634506	medium	found by label and checked by Claude	Kleene algebra	
+Language	stex	https://mathhub.info?a=smglom/sets&p=mod&m=formal-language&s=formal%20language	medium	found by label and checked by Claude	formal language	|
+Language	wikidata	https://www.wikidata.org/wiki/Q192161	medium	chosen by Claude	formal language	
+Language__IsRegular	wikidata	https://www.wikidata.org/wiki/Q752532	medium	chosen by Claude	regular language	
+Language__leftQuotient	stex	https://mathhub.info?a=smglom/sets&p=mod&m=left-right-quotient-languages&s=left%20quotient	medium	found by label and checked by Claude	left quotient	leftquotient|i
+Laplacian__laplacian	wikidata	https://www.wikidata.org/wiki/Q203484	medium	found by label and checked by Claude	Laplace operator	
+Lattice	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=lattice&s=lattice	medium	found by label and checked by Claude	lattice	lattice|
+Lattice	wikidata	https://www.wikidata.org/wiki/Q595364	medium	found by label and checked by Claude	lattice	
+Lattice__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=lattice&s=lattice	medium	found by label and checked by Claude	lattice	lattice|
+Lattice__structure	wikidata	https://www.wikidata.org/wiki/Q595364	medium	found by label and checked by Claude	lattice	
+LaurentPolynomial	wikidata	https://www.wikidata.org/wiki/Q1701125	medium	chosen by Claude	Laurent polynomial	
+LaurentSeries	wikidata	https://www.wikidata.org/wiki/Q425432	medium	chosen by Claude	Laurent series	
+Lean_Circle	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=unit-circle&s=unit%20circle	medium	found by label and checked by Claude	unit circle	|
+Lean_Circle	wikidata	https://www.wikidata.org/wiki/Q203425	medium	found by label and checked by Claude	unit circle	
+Leq	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=less%20than%20or%20equal	low	found by label and checked by Claude	less than or equal	reallethan|ai
+LieAlgebra	wikidata	https://www.wikidata.org/wiki/Q664495	medium	found by label and checked by Claude	Lie algebra	
+LieAlgebra__IsSolvable	wikidata	https://www.wikidata.org/wiki/Q7558992	medium	chosen by Claude	solvable Lie algebra	
+LieRing	wikidata	https://www.wikidata.org/wiki/Q6543829	medium	found by label and checked by Claude	Lie ring	
+LieSubalgebra	wikidata	https://www.wikidata.org/wiki/Q78502423	medium	found by label and checked by Claude	Lie subalgebra	
+LindelofSpace	wikidata	https://www.wikidata.org/wiki/Q936155	medium	found by label and checked by Claude	Lindelöf space	
+LinearAlgebra__FreeProduct	wikidata	https://www.wikidata.org/wiki/Q1454165	low	found by label and checked by Claude	free product	
+LinearIndependent	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=linearly-independent&s=linearly%20independent	medium	chosen by Claude	linearly independent	|
+LinearIndependent	wikidata	https://www.wikidata.org/wiki/Q27670	medium	MathGloss, checked by Claude	linear independence	
+LinearMap	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=linear-map&s=linear	low	chosen by Claude	linear	|
+LinearMap	wikidata	https://www.wikidata.org/wiki/Q207643	medium	MathGloss, checked by Claude	linear map	
+LinearMap__BilinForm	wikidata	https://www.wikidata.org/wiki/Q837924	medium	MathGloss, checked by Claude	bilinear form	
+LinearMap__BilinForm__Nondegenerate	wikidata	https://www.wikidata.org/wiki/Q27961566	medium	MathGloss, checked by Claude	nondegenerate bilinear form	
+LinearMap__GeneralLinearGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=general-linear-group&s=general%20linear%20group	medium	found by label and checked by Claude	general linear group	GLgroup|ii
+LinearMap__GeneralLinearGroup	wikidata	https://www.wikidata.org/wiki/Q524607	medium	MathGloss, checked by Claude	general linear group	
+LinearMap__adjoint	wikidata	https://www.wikidata.org/wiki/Q1509647	medium	chosen by Claude	Hermitian adjoint	
+LinearMap__ker	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=kernel&s=kernel	medium	chosen by Claude	kernel	ker|i
+LinearMap__ker	wikidata	https://www.wikidata.org/wiki/Q2914509	medium	chosen by Claude	kernel	
+LinearOrder	stex	https://mathhub.info?a=smglom/sets&p=mod&m=linear-order&s=linearly%20ordered%20set	medium	found by label and checked by Claude	linearly ordered set	linoset|
+LinearOrder	wikidata	https://www.wikidata.org/wiki/Q369377	medium	chosen by Claude	total order	
+Liouville	wikidata	https://www.wikidata.org/wiki/Q1755697	medium	chosen by Claude	Liouville number	
+LipschitzWith	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=lipschitz-continuous&s=Lipschitz%20continuous	medium	chosen by Claude	Lipschitz continuous	|
+LipschitzWith	wikidata	https://www.wikidata.org/wiki/Q652707	medium	MathGloss, checked by Claude	Lipschitz function	
+List__Palindrome	stex	https://mathhub.info?a=smglom/sets&p=mod&m=reversalword&s=palindrome	medium	found by label and checked by Claude	palindrome	|
+Localization	wikidata	https://www.wikidata.org/wiki/Q289093	medium	chosen by Claude	localization of a ring	
+LocallyCompactSpace	wikidata	https://www.wikidata.org/wiki/Q583034	medium	found by label and checked by Claude	locally compact space	
+LocallyConnectedSpace	wikidata	https://www.wikidata.org/wiki/Q865967	medium	found by label and checked by Claude	locally connected space	
+LocallyConvexSpace	wikidata	https://www.wikidata.org/wiki/Q1572357	medium	found by label and checked by Claude	locally convex space	
+LoopSpace	wikidata	https://www.wikidata.org/wiki/Q2066070	medium	found by label and checked by Claude	loop space	
+LowerSet	stex	https://mathhub.info?a=smglom/sets&p=mod&m=updownset&s=downset	medium	found by label and checked by Claude	downset	|
+LowerSet	wikidata	https://www.wikidata.org/wiki/Q120868099	medium	found by label and checked by Claude	lower set	
+Lt	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=less%20than	low	found by label and checked by Claude	less than	reallessthan|ai
+Matrix	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=matrix&s=matrix	medium	found by label and checked by Claude	matrix	|
+Matrix	wikidata	https://www.wikidata.org/wiki/Q44337	medium	found by label and checked by Claude	matrix	
+Matrix__IsDiag	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=diagonal-matrix&s=diagonal	medium	found by label and checked by Claude	diagonal	|
+Matrix__IsDiag	wikidata	https://www.wikidata.org/wiki/Q332791	medium	chosen by Claude	diagonal matrix	
+Matrix__IsHermitian	wikidata	https://www.wikidata.org/wiki/Q652941	medium	chosen by Claude	hermitian matrix	
+Matrix__IsSymm	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=symmetric-matrix&s=symmetric	medium	chosen by Claude	symmetric	|
+Matrix__PosSemidef	wikidata	https://www.wikidata.org/wiki/Q77601250	low	chosen by Claude	definite matrix	
+Matrix__ProjectiveSpecialLinearGroup	wikidata	https://www.wikidata.org/wiki/Q78498942	medium	found by label and checked by Claude	projective special linear group	
+Matrix__SpecialLinearGroup	wikidata	https://www.wikidata.org/wiki/Q2140900	medium	MathGloss, checked by Claude	special linear group	
+Matrix__adjugate	wikidata	https://www.wikidata.org/wiki/Q225107	medium	chosen by Claude	adjugate matrix	
+Matrix__charpoly	wikidata	https://www.wikidata.org/wiki/Q849705	medium	MathGloss, checked by Claude	characteristic polynomial	
+Matrix__det	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=determinant&s=determinant	medium	chosen by Claude	determinant	determinant|i
+Matrix__det	wikidata	https://www.wikidata.org/wiki/Q178546	medium	MathGloss, checked by Claude	determinant	
+Matrix__hadamard	wikidata	https://www.wikidata.org/wiki/Q3406746	medium	chosen by Claude	Hadamard product	
+Matrix__kronecker	wikidata	https://www.wikidata.org/wiki/Q1238125	medium	chosen by Claude	Kronecker product	
+Matrix__orthogonalGroup	wikidata	https://www.wikidata.org/wiki/Q1783179	medium	MathGloss, checked by Claude	orthogonal group	
+Matrix__rank	wikidata	https://www.wikidata.org/wiki/Q656784	medium	MathGloss, checked by Claude	rank	
+Matrix__row	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=matrix&s=row	medium	found by label and checked by Claude	row	|
+Matrix__specialOrthogonalGroup	wikidata	https://www.wikidata.org/wiki/Q3117934	medium	found by label and checked by Claude	special orthogonal group	
+Matrix__specialUnitaryGroup	wikidata	https://www.wikidata.org/wiki/Q684363	medium	found by label and checked by Claude	special unitary group	
+Matrix__submatrix	wikidata	https://www.wikidata.org/wiki/Q2676163	medium	found by label and checked by Claude	submatrix	
+Matrix__symplecticGroup	wikidata	https://www.wikidata.org/wiki/Q936434	medium	found by label and checked by Claude	symplectic group	
+Matrix__trace	wikidata	https://www.wikidata.org/wiki/Q321102	medium	found by label and checked by Claude	trace	
+Matrix__transpose	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=matrix&s=transposed%20matrix	medium	chosen by Claude	transposed matrix	transposed|i
+Matrix__transpose	wikidata	https://www.wikidata.org/wiki/Q223683	medium	found by label and checked by Claude	transpose matrix	
+Matrix__unitaryGroup	wikidata	https://www.wikidata.org/wiki/Q1500617	medium	MathGloss, checked by Claude	unitary group	
+Matroid	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=matroid&s=matroid	medium	found by label and checked by Claude	matroid	matroid|
+Matroid	wikidata	https://www.wikidata.org/wiki/Q898572	medium	found by label and checked by Claude	matroid	
+Maximal	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=minmax&s=maximal	medium	found by label and checked by Claude	maximal	|
+Measurable	stex	https://mathhub.info?a=smglom/measure-theory&p=mod&m=measurable-function&s=measurable	medium	found by label and checked by Claude	measurable	|
+Measurable	wikidata	https://www.wikidata.org/wiki/Q516776	medium	MathGloss, checked by Claude	measurable function	
+MeasurableSet	stex	https://mathhub.info?a=smglom/measure-theory&p=mod&m=sigma-algebra&s=measurable%20set	medium	found by label and checked by Claude	measurable set	|
+MeasurableSet	wikidata	https://www.wikidata.org/wiki/Q3054889	medium	found by label and checked by Claude	measurable set	
+MeasurableSpace	stex	https://mathhub.info?a=smglom/measure-theory&p=mod&m=sigma-algebra&s=measurable%20space	medium	found by label and checked by Claude	measurable space	|
+MeasurableSpace	wikidata	https://www.wikidata.org/wiki/Q3058218	medium	MathGloss, checked by Claude	measurable space	
+MeasureTheory__AnalyticSet	wikidata	https://www.wikidata.org/wiki/Q485312	medium	found by label and checked by Claude	analytic set	
+MeasureTheory__ComplexMeasure	wikidata	https://www.wikidata.org/wiki/Q1153427	medium	found by label and checked by Claude	complex measure	
+MeasureTheory__Content	wikidata	https://www.wikidata.org/wiki/Q5165061	medium	found by label and checked by Claude	content	
+MeasureTheory__Filtration	wikidata	https://www.wikidata.org/wiki/Q55647796	medium	chosen by Claude	filtration	
+MeasureTheory__Integrable	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=lebesgueintegral&s=Lebesgue%20integrable	medium	chosen by Claude	Lebesgue integrable	|
+MeasureTheory__Integrable	wikidata	https://www.wikidata.org/wiki/Q80091	low	MathGloss, checked by Claude	integral	
+MeasureTheory__IsProbabilityMeasure	stex	https://mathhub.info?a=smglom/probability&p=mod&m=simplified-probability-space&s=probability%20measure	medium	found by label and checked by Claude	probability measure	SPSmeasure|i
+MeasureTheory__IsProbabilityMeasure	wikidata	https://www.wikidata.org/wiki/Q355020	medium	MathGloss, checked by Claude	probability measure	
+MeasureTheory__IsSetAlgebra	stex	https://mathhub.info?a=smglom/measure-theory&p=mod&m=set-algebra&s=set%20algebra	medium	found by label and checked by Claude	set algebra	setalgebra|
+MeasureTheory__IsStoppingTime	wikidata	https://www.wikidata.org/wiki/Q1288707	medium	chosen by Claude	stopping time	
+MeasureTheory__Lp	wikidata	https://www.wikidata.org/wiki/Q305936	medium	chosen by Claude	Lp space	
+MeasureTheory__Martingale	wikidata	https://www.wikidata.org/wiki/Q534112	medium	found by label and checked by Claude	martingale	
+MeasureTheory__Measure	stex	https://mathhub.info?a=smglom/measure-theory&p=mod&m=measure&s=measure	medium	found by label and checked by Claude	measure	measure|i
+MeasureTheory__Measure	wikidata	https://www.wikidata.org/wiki/Q192276	medium	MathGloss, checked by Claude	measure	
+MeasureTheory__MeasureSpace	stex	https://mathhub.info?a=smglom/measure-theory&p=mod&m=measure&s=measure%20space	medium	found by label and checked by Claude	measure space	measurespace|
+MeasureTheory__MeasureSpace	wikidata	https://www.wikidata.org/wiki/Q3058212	medium	found by label and checked by Claude	measure space	
+MeasureTheory__Measure__AbsolutelyContinuous	wikidata	https://www.wikidata.org/wiki/Q332504	medium	chosen by Claude	absolute continuity	
+MeasureTheory__Measure__IsHaarMeasure	wikidata	https://www.wikidata.org/wiki/Q1162676	medium	found by label and checked by Claude	Haar measure	
+MeasureTheory__Measure__count	wikidata	https://www.wikidata.org/wiki/Q247204	medium	MathGloss, checked by Claude	counting measure	
+MeasureTheory__Measure__dirac	wikidata	https://www.wikidata.org/wiki/Q1227387	medium	chosen by Claude	Dirac measure	
+MeasureTheory__Measure__hausdorffMeasure	wikidata	https://www.wikidata.org/wiki/Q1591095	medium	found by label and checked by Claude	Hausdorff measure	
+MeasureTheory__Measure__prod	wikidata	https://www.wikidata.org/wiki/Q1572094	medium	chosen by Claude	product measure	
+MeasureTheory__OuterMeasure	wikidata	https://www.wikidata.org/wiki/Q258374	medium	found by label and checked by Claude	outer measure	
+MeasureTheory__ProbabilityMeasure	stex	https://mathhub.info?a=smglom/probability&p=mod&m=probability-measure&s=probability	medium	found by label and checked by Claude	probability	|
+MeasureTheory__SFinite	wikidata	https://www.wikidata.org/wiki/Q47008575	medium	found by label and checked by Claude	s-finite measure	
+MeasureTheory__SMulInvariantMeasure	wikidata	https://www.wikidata.org/wiki/Q4200518	medium	found by label and checked by Claude	Invariant measure	
+MeasureTheory__SigmaFinite	wikidata	https://www.wikidata.org/wiki/Q291430	medium	chosen by Claude	σ-finite measure	
+MeasureTheory__SignedMeasure	wikidata	https://www.wikidata.org/wiki/Q1764371	medium	found by label and checked by Claude	signed measure	
+MeasureTheory__SignedMeasure__totalVariation	wikidata	https://www.wikidata.org/wiki/Q1936288	medium	found by label and checked by Claude	total variation	
+MeasureTheory__SimpleFunc	wikidata	https://www.wikidata.org/wiki/Q913022	medium	found by label and checked by Claude	simple function	
+MeasureTheory__charFun	wikidata	https://www.wikidata.org/wiki/Q822139	low	chosen by Claude	characteristic function	
+MeasureTheory__convolution	wikidata	https://www.wikidata.org/wiki/Q210857	medium	MathGloss, checked by Claude	convolution	
+MeasureTheory__integral	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=lebesgueintegral&s=Lebesgue%20integral	medium	chosen by Claude	Lebesgue integral	lebesgueint|biii
+MeasureTheory__integral	wikidata	https://www.wikidata.org/wiki/Q80091	medium	chosen by Claude	integral	
+MeasureTheory__lintegral	wikidata	https://www.wikidata.org/wiki/Q853831	medium	chosen by Claude	Lebesgue integration	
+Membership__mem	stex	https://mathhub.info?a=smglom/sets&p=mod&m=set&s=element	medium	found by label and checked by Claude	element	|
+Membership__mem	wikidata	https://www.wikidata.org/wiki/Q379825	medium	found by label and checked by Claude	element	
+Meromorphic	wikidata	https://www.wikidata.org/wiki/Q217616	medium	found by label and checked by Claude	meromorphic function	
+MetricSpace	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=metric-space&s=metric%20space	medium	found by label and checked by Claude	metric space	metricspace|
+MetricSpace	wikidata	https://www.wikidata.org/wiki/Q180953	medium	found by label and checked by Claude	metric space	
+Metric__ball	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=ball&s=open%20ball	medium	chosen by Claude	open ball	openball|ii
+Metric__ball	wikidata	https://www.wikidata.org/wiki/Q838611	medium	chosen by Claude	ball	
+Metric__closedBall	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=ball&s=closed%20ball	medium	chosen by Claude	closed ball	closedball|ii
+Metric__closedBall	wikidata	https://www.wikidata.org/wiki/Q2921733	medium	chosen by Claude	closed ball	
+Metric__diam	wikidata	https://www.wikidata.org/wiki/Q131598137	medium	chosen by Claude	Diameter of a set	
+Metric__sphere	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=sphere&s=sphere	low	chosen by Claude	sphere	sphere|i
+Metric__sphere	wikidata	https://www.wikidata.org/wiki/Q12507	low	chosen by Claude	sphere	
+Minimal	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=minmax&s=minimal	medium	found by label and checked by Claude	minimal	|
+ModularForm	wikidata	https://www.wikidata.org/wiki/Q870797	medium	chosen by Claude	modular form	
+Module	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=ring-module&s=module	medium	found by label and checked by Claude	module	rmodule|
+Module	wikidata	https://www.wikidata.org/wiki/Q18848	medium	found by label and checked by Claude	module	
+ModuleCat	wikidata	https://www.wikidata.org/wiki/Q5051857	medium	found by label and checked by Claude	category of modules	
+Module__Basis	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=basis&s=basis	medium	found by label and checked by Claude	basis	|
+Module__Basis	wikidata	https://www.wikidata.org/wiki/Q189569	medium	found by label and checked by Claude	basis	
+Module__Basis__SmithNormalForm	wikidata	https://www.wikidata.org/wiki/Q7545384	medium	found by label and checked by Claude	Smith normal form	
+Module__Basis__dualBasis	wikidata	https://www.wikidata.org/wiki/Q2297777	medium	found by label and checked by Claude	dual basis	
+Module__Dual	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=dual-space&s=dual	medium	chosen by Claude	dual	dual|i
+Module__Dual	wikidata	https://www.wikidata.org/wiki/Q752487	medium	MathGloss, checked by Claude	dual space	
+Module__Dual__transpose	wikidata	https://www.wikidata.org/wiki/Q2858846	medium	MathGloss, checked by Claude	transpose of a linear map	
+Module__End	wikidata	https://www.wikidata.org/wiki/Q3054018	medium	found by label and checked by Claude	linear endomorphism	
+Module__End__Eigenvalues	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=eigenvalue&s=eigenvalue	medium	found by label and checked by Claude	eigenvalue	|
+Module__End__Eigenvalues	wikidata	https://www.wikidata.org/wiki/Q3553768	medium	found by label and checked by Claude	eigenvalue	
+Module__End__eigenspace	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=eigenspace&s=eigenspace	medium	found by label and checked by Claude	eigenspace	eigenspace|i
+Module__End__genEigenspace	wikidata	https://www.wikidata.org/wiki/Q970767	low	MathGloss, checked by Claude	generalized eigenvector	
+Module__Finite	wikidata	https://www.wikidata.org/wiki/Q1340572	medium	found by label and checked by Claude	finitely generated module	
+Module__Flat	wikidata	https://www.wikidata.org/wiki/Q1426191	medium	found by label and checked by Claude	flat module	
+Module__Free	wikidata	https://www.wikidata.org/wiki/Q1292333	medium	found by label and checked by Claude	free module	
+Module__IsTorsionFree	wikidata	https://www.wikidata.org/wiki/Q7827200	medium	found by label and checked by Claude	torsion-free module	
+Module__Projective	wikidata	https://www.wikidata.org/wiki/Q942423	medium	found by label and checked by Claude	projective module	
+Module__annihilator	wikidata	https://www.wikidata.org/wiki/Q567083	medium	found by label and checked by Claude	annihilator	
+Module__finrank	wikidata	https://www.wikidata.org/wiki/Q929302	low	chosen by Claude	dimension of a vector space	
+Module__length	wikidata	https://www.wikidata.org/wiki/Q1761084	medium	found by label and checked by Claude	length	
+Module__structure	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=ring-module&s=module	medium	found by label and checked by Claude	module	rmodule|
+Module__structure	wikidata	https://www.wikidata.org/wiki/Q18848	medium	found by label and checked by Claude	module	
+Monoid	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=monoid&s=monoid	medium	found by label and checked by Claude	monoid	monoid|
+Monoid	wikidata	https://www.wikidata.org/wiki/Q208237	medium	found by label and checked by Claude	monoid	
+MonoidHom	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=monoid-homomorphism&s=monoid%20homomorphism	medium	found by label and checked by Claude	monoid homomorphism	|
+MonoidHom	wikidata	https://www.wikidata.org/wiki/Q868169	low	MathGloss, checked by Claude	group homomorphism	
+MonoidHom__ker	wikidata	https://www.wikidata.org/wiki/Q574844	medium	chosen by Claude	kernel	
+Monoid__exponent	wikidata	https://www.wikidata.org/wiki/Q32998717	medium	chosen by Claude	exponent of a group	
+Monoid__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=monoid&s=monoid	medium	found by label and checked by Claude	monoid	monoid|
+Monoid__structure	wikidata	https://www.wikidata.org/wiki/Q208237	medium	found by label and checked by Claude	monoid	
+Monotone	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=monotonic-functions&s=monotone	medium	found by label and checked by Claude	monotone	|
+Monotone	wikidata	https://www.wikidata.org/wiki/Q194404	medium	found by label and checked by Claude	monotonic function	
+Mul	wikidata	https://www.wikidata.org/wiki/Q679903	medium	found by label and checked by Claude	magma	
+MulAction	wikidata	https://www.wikidata.org/wiki/Q288465	medium	chosen by Claude	group action	
+MulAction__orbit	wikidata	https://www.wikidata.org/wiki/Q17859776	medium	found by label and checked by Claude	orbit of a group action	
+MulChar	wikidata	https://www.wikidata.org/wiki/Q17099189	medium	found by label and checked by Claude	multiplicative character	
+MulOneClass	wikidata	https://www.wikidata.org/wiki/Q111485852	medium	found by label and checked by Claude	unital magma	
+Mul__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=magma&s=magma	medium	found by label and checked by Claude	magma	magma|
+MultilinearMap	wikidata	https://www.wikidata.org/wiki/Q1952404	medium	MathGloss, checked by Claude	multilinear map	
+Multiset	stex	https://mathhub.info?a=smglom/sets&p=mod&m=multiset&s=multiset	medium	found by label and checked by Claude	multiset	multiset|
+Multiset	wikidata	https://www.wikidata.org/wiki/Q864377	medium	chosen by Claude	multiset	
+MvPolynomial	wikidata	https://www.wikidata.org/wiki/Q1455652	medium	chosen by Claude	polynomial ring	
+MvPolynomial__IsSymmetric	wikidata	https://www.wikidata.org/wiki/Q930499	medium	MathGloss, checked by Claude	symmetric polynomial	
+Nat	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=naturalnumbers&s=natural%20number	medium	found by label and checked by Claude	natural number	NaturalNumbers|
+Nat	wikidata	https://www.wikidata.org/wiki/Q21199	medium	found by label and checked by Claude	natural number	
+Nat__Abundant	stex	https://mathhub.info?a=smglom/numbers&p=mod&m=abundantnumber&s=abundant%20number	medium	found by label and checked by Claude	abundant number	|
+Nat__Abundant	wikidata	https://www.wikidata.org/wiki/Q223722	medium	found by label and checked by Claude	abundant number	
+Nat__Coprime	stex	https://mathhub.info?a=smglom/primes&p=mod&m=coprime&s=coprime	medium	found by label and checked by Claude	coprime	coprime|a
+Nat__Coprime	wikidata	https://www.wikidata.org/wiki/Q104752	medium	found by label and checked by Claude	coprime integers	
+Nat__Deficient	stex	https://mathhub.info?a=smglom/numbers&p=mod&m=deficientnumber&s=deficient%20number	medium	found by label and checked by Claude	deficient number	|
+Nat__Deficient	wikidata	https://www.wikidata.org/wiki/Q467511	medium	found by label and checked by Claude	deficient number	
+Nat__ModEq	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=congruence&s=congruent%20modulo	medium	chosen by Claude	congruent modulo	congmod|ai
+Nat__ModEq	wikidata	https://www.wikidata.org/wiki/Q319400	low	chosen by Claude	modular arithmetic	
+Nat__Partition	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=integer-partition&s=partition	medium	found by label and checked by Claude	partition	|
+Nat__Partition	wikidata	https://www.wikidata.org/wiki/Q1082910	medium	found by label and checked by Claude	integer partition	
+Nat__Perfect	wikidata	https://www.wikidata.org/wiki/Q170043	medium	chosen by Claude	perfect number	
+Nat__Pseudoperfect	wikidata	https://www.wikidata.org/wiki/Q2067166	medium	found by label and checked by Claude	pseudoperfect number	
+Nat__choose	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=binomial-coefficient&s=binomial%20coefficient	medium	chosen by Claude	binomial coefficient	bincoeff|ii
+Nat__choose	wikidata	https://www.wikidata.org/wiki/Q209875	medium	chosen by Claude	binomial coefficient	
+Nat__fermatNumber	stex	https://mathhub.info?a=smglom/numbers&p=mod&m=fermatnumber&s=Fermat%20number	medium	found by label and checked by Claude	Fermat number	FNumber|i
+Nat__fermatNumber	wikidata	https://www.wikidata.org/wiki/Q207264	medium	found by label and checked by Claude	Fermat number	
+Nat__lcm	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=leastcommonmultiple&s=lcm	medium	found by label and checked by Claude	lcm	leastcommonmultiple|a
+Nat__lcm	wikidata	https://www.wikidata.org/wiki/Q102761	medium	chosen by Claude	least common multiple	
+Nat__pred	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=naturalnumbers&s=predecessor	medium	found by label and checked by Claude	predecessor	natpred|i
+Nat__primeFactorsList	wikidata	https://www.wikidata.org/wiki/Q4846249	low	chosen by Claude	integer factorization	
+Nat__stirlingSecond	wikidata	https://www.wikidata.org/wiki/Q2601117	medium	chosen by Claude	Stirling numbers of the second kind	
+Nat__totient	wikidata	https://www.wikidata.org/wiki/Q190026	medium	chosen by Claude	Euler's totient function	
+Neg__neg	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=arithmetics&s=uminus	low	chosen by Claude	uminus	auminus|i
+Neq	stex	https://mathhub.info?a=smglom/mv&p=mod&m=equal&s=not%20equal	medium	found by label and checked by Claude	not equal	notequal|ai
+NonUnitalRing	wikidata	https://www.wikidata.org/wiki/Q17102802	medium	found by label and checked by Claude	rng	
+Norm__norm	stex	https://mathhub.info?a=smglom/functional-analysis&p=mod&m=seminorm&s=norm	medium	found by label and checked by Claude	norm	norm|i
+Norm__norm	wikidata	https://www.wikidata.org/wiki/Q956437	medium	found by label and checked by Claude	norm	
+Normal	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=normalextension&s=normal	medium	chosen by Claude	normal	|
+Normal	wikidata	https://www.wikidata.org/wiki/Q2331395	medium	chosen by Claude	normal extension	
+NormalSpace	wikidata	https://www.wikidata.org/wiki/Q1071795	medium	chosen by Claude	normal space	
+NormedAlgebra	wikidata	https://www.wikidata.org/wiki/Q1999917	medium	found by label and checked by Claude	normed algebra	
+NormedRing	wikidata	https://www.wikidata.org/wiki/Q110571247	medium	found by label and checked by Claude	normed ring	
+NormedSpace	wikidata	https://www.wikidata.org/wiki/Q726210	medium	found by label and checked by Claude	normed vector space	
+NormedSpace__exp	wikidata	https://www.wikidata.org/wiki/Q1191722	low	MathGloss, checked by Claude	matrix exponential	
+NumberField	stex	https://mathhub.info?a=smglom/elliptic-curves&p=mod&m=number-field&s=number%20field	medium	found by label and checked by Claude	number field	|
+NumberField	wikidata	https://www.wikidata.org/wiki/Q616608	medium	chosen by Claude	algebraic number field	
+NumberField__IsTotallyReal	stex	https://mathhub.info?a=smglom/elliptic-curves&p=mod&m=totally-real&s=totally%20real	medium	found by label and checked by Claude	totally real	|
+NumberField__classNumber	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=class-number&s=class%20number	medium	found by label and checked by Claude	class number	|
+NumberField__discr	wikidata	https://www.wikidata.org/wiki/Q1228885	medium	chosen by Claude	discriminant of an algebraic number field	
+OnePoint	wikidata	https://www.wikidata.org/wiki/Q864919	medium	chosen by Claude	Alexandroff extension	
+Opposite	wikidata	https://www.wikidata.org/wiki/Q7098616	low	chosen by Claude	opposite category	
+Option	wikidata	https://www.wikidata.org/wiki/Q7099015	medium	chosen by Claude	option type	
+OrderEmbedding	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=order-embedding&s=order%20embedding	medium	found by label and checked by Claude	order embedding	|
+OrderIso	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=order-isomorphism&s=order%20isomorphism	medium	found by label and checked by Claude	order isomorphism	|
+OrderIso	wikidata	https://www.wikidata.org/wiki/Q997521	medium	found by label and checked by Claude	order isomorphism	
+OrderType	wikidata	https://www.wikidata.org/wiki/Q620006	medium	found by label and checked by Claude	order type	
+Order__IsIdeal	wikidata	https://www.wikidata.org/wiki/Q1656686	medium	found by label and checked by Claude	ideal	
+Order__PFilter	wikidata	https://www.wikidata.org/wiki/Q1052692	medium	found by label and checked by Claude	filter	
+Ordinal	stex	https://mathhub.info?a=smglom/sets&p=mod&m=ordinal&s=ordinal	medium	found by label and checked by Claude	ordinal	|
+Orientation	wikidata	https://www.wikidata.org/wiki/Q1052451	medium	found by label and checked by Claude	orientation	
+Orthonormal	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=orthogonal-orthonormal-vector&s=orthonormal	medium	found by label and checked by Claude	orthonormal	|
+Orthonormal	wikidata	https://www.wikidata.org/wiki/Q1411166	medium	chosen by Claude	orthonormality	
+OrthonormalBasis	wikidata	https://www.wikidata.org/wiki/Q2365325	medium	chosen by Claude	orthonormal basis	
+PFun	stex	https://mathhub.info?a=smglom/sets&p=mod&m=functions&s=partial%20function	medium	found by label and checked by Claude	partial function	partfun|iai
+PFun	wikidata	https://www.wikidata.org/wiki/Q1756942	medium	found by label and checked by Claude	partial function	
+PFunctor	wikidata	https://www.wikidata.org/wiki/Q48842893	medium	found by label and checked by Claude	polynomial functor	
+PMF	stex	https://mathhub.info?a=smglom/probability&p=mod&m=discrete-probability-space&s=probability%20mass%20function	medium	found by label and checked by Claude	probability mass function	DPSpmf|i
+PNat	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=naturalnumbers&s=positive%20natural%20number	medium	found by label and checked by Claude	positive natural number	PositiveNaturalNumbers|
+Padic	wikidata	https://www.wikidata.org/wiki/Q311627	medium	found by label and checked by Claude	p-adic number	
+PadicInt	wikidata	https://www.wikidata.org/wiki/Q11756524	medium	found by label and checked by Claude	p-adic integer	
+ParacompactSpace	wikidata	https://www.wikidata.org/wiki/Q970119	medium	chosen by Claude	paracompact space	
+PartialOrder	stex	https://mathhub.info?a=smglom/sets&p=mod&m=partial-order&s=poset	medium	found by label and checked by Claude	poset	poset|
+PartialOrder	wikidata	https://www.wikidata.org/wiki/Q474715	medium	found by label and checked by Claude	partially ordered set	
+PartitionOfUnity	wikidata	https://www.wikidata.org/wiki/Q191690	medium	found by label and checked by Claude	partition of unity	
+Path	stex	https://mathhub.info?a=smglom/topology&p=mod&m=tspath&s=path	medium	found by label and checked by Claude	path	|
+Path	wikidata	https://www.wikidata.org/wiki/Q1366002	medium	found by label and checked by Claude	path	
+PathConnectedSpace	wikidata	https://www.wikidata.org/wiki/Q3487687	medium	found by label and checked by Claude	path-connected space	
+Path__Homotopic	stex	https://mathhub.info?a=smglom/topology&p=mod&m=homotopic&s=homotopic	medium	found by label and checked by Claude	homotopic	|
+Pell__IsPell	wikidata	https://www.wikidata.org/wiki/Q853067	low	chosen by Claude	Pell's equation	
+Perfect	wikidata	https://www.wikidata.org/wiki/Q7168101	medium	found by label and checked by Claude	perfect set	
+PerfectField	wikidata	https://www.wikidata.org/wiki/Q2997817	medium	found by label and checked by Claude	perfect field	
+PolishSpace	wikidata	https://www.wikidata.org/wiki/Q1207972	medium	chosen by Claude	Polish space	
+Polygon	stex	https://mathhub.info?a=smglom/geometry&p=mod&m=polygon&s=polygon	medium	found by label and checked by Claude	polygon	|
+Polygon	wikidata	https://www.wikidata.org/wiki/Q37555	low	found by label and checked by Claude	polygon	
+Polynomial	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=polynomial&s=polynomial	medium	found by label and checked by Claude	polynomial	|
+Polynomial	wikidata	https://www.wikidata.org/wiki/Q1455652	medium	chosen by Claude	polynomial ring	
+Polynomial__Chebyshev__T	wikidata	https://www.wikidata.org/wiki/Q619511	medium	chosen by Claude	Chebyshev polynomial	
+Polynomial__IsRoot	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=root&s=root	medium	found by label and checked by Claude	root	|
+Polynomial__IsRoot	wikidata	https://www.wikidata.org/wiki/Q214604	medium	chosen by Claude	zero of a function	
+Polynomial__IsSplittingField	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=splittingfield&s=splitting%20field	medium	found by label and checked by Claude	splitting field	|
+Polynomial__Monic	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=polynomial&s=monic	medium	found by label and checked by Claude	monic	|
+Polynomial__Monic	wikidata	https://www.wikidata.org/wiki/Q3099696	medium	chosen by Claude	monic polynomial	
+Polynomial__Separable	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=separablepolynomial&s=separable	medium	found by label and checked by Claude	separable	|
+Polynomial__Separable	wikidata	https://www.wikidata.org/wiki/Q2530089	medium	chosen by Claude	separable polynomial	
+Polynomial__SplittingField	wikidata	https://www.wikidata.org/wiki/Q1996100	medium	MathGloss, checked by Claude	splitting field	
+Polynomial__cyclotomic	wikidata	https://www.wikidata.org/wiki/Q1051983	medium	chosen by Claude	cyclotomic polynomial	
+Polynomial__degree	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=polynomial&s=degree	medium	found by label and checked by Claude	degree	degree|i
+Polynomial__degree	wikidata	https://www.wikidata.org/wiki/Q1473607	medium	found by label and checked by Claude	degree of a polynomial	
+Polynomial__derivative	wikidata	https://www.wikidata.org/wiki/Q1955819	medium	chosen by Claude	formal derivative	
+Polynomial__discr	wikidata	https://www.wikidata.org/wiki/Q192487	medium	chosen by Claude	discriminant	
+Polynomial__monomial	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=polynomial&s=monomial	medium	found by label and checked by Claude	monomial	|
+Polynomial__resultant	wikidata	https://www.wikidata.org/wiki/Q1168321	medium	found by label and checked by Claude	resultant	
+Polynomial__rootMultiplicity	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=root-multiplicity&s=multiplicity	medium	chosen by Claude	multiplicity	|
+Polynomial__rootMultiplicity	wikidata	https://www.wikidata.org/wiki/Q2228257	medium	MathGloss, checked by Claude	multiplicity	
+PowerSeries	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=powerseries&s=power%20series	medium	found by label and checked by Claude	power series	|
+PowerSeries	wikidata	https://www.wikidata.org/wiki/Q206925	medium	found by label and checked by Claude	power series	
+Preorder	stex	https://mathhub.info?a=smglom/sets&p=mod&m=preorder&s=proset	medium	found by label and checked by Claude	proset	proset|
+Prime	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=prime-element&s=prime	medium	found by label and checked by Claude	prime	|
+Prime	wikidata	https://www.wikidata.org/wiki/Q240651	medium	found by label and checked by Claude	prime element	
+PrimeSpectrum	wikidata	https://www.wikidata.org/wiki/Q1154351	medium	chosen by Claude	spectrum of a ring	
+Primrec	stex	https://mathhub.info?a=smglom/theocs&p=mod&m=primitive-recursion&s=primitive%20recursive	medium	found by label and checked by Claude	primitive recursive	|
+Primrec	wikidata	https://www.wikidata.org/wiki/Q1570472	medium	chosen by Claude	primitive recursive function	
+ProbabilityTheory__Indep	stex	https://mathhub.info?a=smglom/probability&p=mod&m=independent&s=independent	medium	found by label and checked by Claude	independent	independent|a
+ProbabilityTheory__IndepFun	stex	https://mathhub.info?a=smglom/probability&p=mod&m=independent&s=independent	medium	found by label and checked by Claude	independent	independent|a
+ProbabilityTheory__IndepFun	wikidata	https://www.wikidata.org/wiki/Q625303	medium	chosen by Claude	independent events	
+ProbabilityTheory__cond	wikidata	https://www.wikidata.org/wiki/Q327069	medium	MathGloss, checked by Claude	conditional probability	
+ProbabilityTheory__covariance	wikidata	https://www.wikidata.org/wiki/Q201984	medium	chosen by Claude	covariance	
+ProbabilityTheory__iIndepFun	wikidata	https://www.wikidata.org/wiki/Q625303	medium	MathGloss, checked by Claude	independent events	
+ProbabilityTheory__moment	wikidata	https://www.wikidata.org/wiki/Q638982	medium	MathGloss, checked by Claude	moment	
+ProbabilityTheory__variance	stex	https://mathhub.info?a=smglom/probability&p=mod&m=variance&s=variance	medium	found by label and checked by Claude	variance	variance|i
+Prod	wikidata	https://www.wikidata.org/wiki/Q173740	medium	chosen by Claude	Cartesian product	
+Projectivization	wikidata	https://www.wikidata.org/wiki/Q7249479	medium	found by label and checked by Claude	projectivization	
+PseudoMetricSpace	wikidata	https://www.wikidata.org/wiki/Q1397059	medium	found by label and checked by Claude	pseudometric space	
+QuadraticForm	wikidata	https://www.wikidata.org/wiki/Q736753	medium	MathGloss, checked by Claude	quadratic form	
+Quantale	wikidata	https://www.wikidata.org/wiki/Q7268888	medium	found by label and checked by Claude	quantale	
+Quaternion	wikidata	https://www.wikidata.org/wiki/Q173853	medium	found by label and checked by Claude	quaternion	
+QuaternionAlgebra	wikidata	https://www.wikidata.org/wiki/Q2835967	medium	found by label and checked by Claude	quaternion algebra	
+QuaternionGroup	wikidata	https://www.wikidata.org/wiki/Q1335680	medium	found by label and checked by Claude	quaternion group	
+Quiver	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=quiver&s=quiver	medium	found by label and checked by Claude	quiver	quiver|
+Quiver	wikidata	https://www.wikidata.org/wiki/Q493980	medium	found by label and checked by Claude	quiver	
+Quiver__IsStronglyConnected	wikidata	https://www.wikidata.org/wiki/Q122389658	medium	found by label and checked by Claude	strongly connected graph	
+Quiver__StronglyConnectedComponent	wikidata	https://www.wikidata.org/wiki/Q2003238	medium	found by label and checked by Claude	strongly connected component	
+REPred	wikidata	https://www.wikidata.org/wiki/Q676835	medium	chosen by Claude	recursively enumerable set	
+Rat	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=rationalnumbers&s=rational%20number	medium	found by label and checked by Claude	rational number	|
+Rat	wikidata	https://www.wikidata.org/wiki/Q1244890	medium	found by label and checked by Claude	rational number	
+RatFunc	wikidata	https://www.wikidata.org/wiki/Q41237	medium	found by label and checked by Claude	rational function	
+Rat__den	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=rationalnumbers&s=denominator	medium	found by label and checked by Claude	denominator	|
+Rat__num	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=rationalnumbers&s=numerator	medium	found by label and checked by Claude	numerator	|
+Real	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realnumbers&s=real%20number	medium	found by label and checked by Claude	real number	RealNumbers|
+Real	wikidata	https://www.wikidata.org/wiki/Q12916	medium	found by label and checked by Claude	real number	
+Real__Gamma	wikidata	https://www.wikidata.org/wiki/Q190573	medium	chosen by Claude	gamma function	
+Real__arctan	stex	https://mathhub.info?a=smglom/trigonometry&p=mod&m=tangent&s=arctangent	medium	chosen by Claude	arctangent	arctangent|i
+Real__cos	stex	https://mathhub.info?a=smglom/trigonometry&p=mod&m=cosine-series&s=cosine	medium	chosen by Claude	cosine	cosine|i
+Real__cos	wikidata	https://www.wikidata.org/wiki/Q13647261	low	chosen by Claude	sine and cosine	
+Real__cosh	stex	https://mathhub.info?a=smglom/trigonometry&p=mod&m=hypcosine-series&s=hypcosine	low	chosen by Claude	hypcosine	hypcosine|i
+Real__cosh	wikidata	https://www.wikidata.org/wiki/Q204034	low	chosen by Claude	hyperbolic function	
+Real__exp	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=exponential-function&s=exponential%20function	medium	chosen by Claude	exponential function	expfun|i
+Real__goldenRatio	stex	https://mathhub.info?a=smglom/constants&p=mod&m=goldenratio&s=golden%20ratio	medium	found by label and checked by Claude	golden ratio	goldenratio|
+Real__goldenRatio	wikidata	https://www.wikidata.org/wiki/Q41690	medium	chosen by Claude	golden ratio	
+Real__log	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=naturallogarithm&s=natural%20logarithm	medium	chosen by Claude	natural logarithm	natlog|i
+Real__log	wikidata	https://www.wikidata.org/wiki/Q11197	medium	MathGloss, checked by Claude	logarithm	
+Real__logb	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=logarithm&s=logarithm	medium	chosen by Claude	logarithm	logbase|ii
+Real__pi	stex	https://mathhub.info?a=smglom/constants&p=mod&m=pinumber&s=pinumber	medium	chosen by Claude	pinumber	pinumber|
+Real__rpow	wikidata	https://www.wikidata.org/wiki/Q33456	medium	MathGloss, checked by Claude	exponentiation	
+Real__sin	stex	https://mathhub.info?a=smglom/trigonometry&p=mod&m=sine-series&s=sine	medium	chosen by Claude	sine	sine|i
+Real__sinh	stex	https://mathhub.info?a=smglom/trigonometry&p=mod&m=hypsine-series&s=hypsine	low	chosen by Claude	hypsine	hypsine|i
+Real__sqrt	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=square%20root	medium	chosen by Claude	square root	realsqrt|i
+Real__sqrt	wikidata	https://www.wikidata.org/wiki/Q134237	medium	chosen by Claude	square root	
+Real__tan	stex	https://mathhub.info?a=smglom/trigonometry&p=mod&m=tangent&s=tangent	medium	chosen by Claude	tangent	tangent|i
+RegularExpression	wikidata	https://www.wikidata.org/wiki/Q185612	medium	chosen by Claude	regular expression	
+RegularSpace	wikidata	https://www.wikidata.org/wiki/Q1193403	medium	found by label and checked by Claude	regular space	
+Representation	wikidata	https://www.wikidata.org/wiki/Q1055807	medium	chosen by Claude	group representation	
+Representation__IsIrreducible	wikidata	https://www.wikidata.org/wiki/Q13690522	medium	chosen by Claude	irreducible representation	
+Ring	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=ring&s=ring	medium	found by label and checked by Claude	ring	ring|
+Ring	wikidata	https://www.wikidata.org/wiki/Q161172	medium	MathGloss, checked by Claude	ring	
+RingCat	wikidata	https://www.wikidata.org/wiki/Q5051859	medium	found by label and checked by Claude	category of rings	
+RingHom	wikidata	https://www.wikidata.org/wiki/Q1194212	medium	MathGloss, checked by Claude	ring homomorphism	
+RingHom__ker	wikidata	https://www.wikidata.org/wiki/Q574844	medium	chosen by Claude	kernel	
+Ring__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=ring&s=ring	medium	found by label and checked by Claude	ring	ring|
+Ring__structure	wikidata	https://www.wikidata.org/wiki/Q161172	medium	found by label and checked by Claude	ring	
+RootPairing__IsRootSystem	wikidata	https://www.wikidata.org/wiki/Q534131	medium	found by label and checked by Claude	root system	
+RootPairing__weylGroup	wikidata	https://www.wikidata.org/wiki/Q768074	medium	found by label and checked by Claude	Weyl group	
+SDiff__sdiff	stex	https://mathhub.info?a=smglom/sets&p=mod&m=setdiff&s=set%20difference	low	chosen by Claude	set difference	setdiff|ii
+SDiff__sdiff	wikidata	https://www.wikidata.org/wiki/Q242767	low	chosen by Claude	complement	
+SProd__sprod	wikidata	https://www.wikidata.org/wiki/Q173740	medium	chosen by Claude	Cartesian product	
+SSet	wikidata	https://www.wikidata.org/wiki/Q1467124	medium	found by label and checked by Claude	simplicial set	
+SSet__KanComplex	wikidata	https://www.wikidata.org/wiki/Q109012778	medium	found by label and checked by Claude	Kan complex	
+SchauderBasis	wikidata	https://www.wikidata.org/wiki/Q777879	medium	found by label and checked by Claude	Schauder basis	
+SchwartzMap	wikidata	https://www.wikidata.org/wiki/Q1369621	medium	chosen by Claude	Schwartz space	
+SecondCountableTopology	stex	https://mathhub.info?a=smglom/topology&p=mod&m=secondcountablespace&s=second%20countable%20space	medium	found by label and checked by Claude	second countable space	secondcountablespace|
+SecondCountableTopology	wikidata	https://www.wikidata.org/wiki/Q1363919	medium	found by label and checked by Claude	second-countable space	
+SemidirectProduct	wikidata	https://www.wikidata.org/wiki/Q291126	medium	found by label and checked by Claude	semidirect product	
+Semifield	wikidata	https://www.wikidata.org/wiki/Q97598360	medium	found by label and checked by Claude	semifield	
+Semigroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=semigroup&s=semigroup	medium	found by label and checked by Claude	semigroup	semigroup|
+Semigroup	wikidata	https://www.wikidata.org/wiki/Q207348	medium	found by label and checked by Claude	semigroup	
+Semigroup__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=semigroup&s=semigroup	medium	found by label and checked by Claude	semigroup	semigroup|
+Semigroup__structure	wikidata	https://www.wikidata.org/wiki/Q207348	medium	found by label and checked by Claude	semigroup	
+SemilatticeInf	stex	https://mathhub.info?a=smglom/sets&p=mod&m=meetjoin-semilattice&s=meet%20semilattice	medium	found by label and checked by Claude	meet semilattice	|
+SemilatticeSup	stex	https://mathhub.info?a=smglom/sets&p=mod&m=meetjoin-semilattice&s=join%20semilattice	medium	found by label and checked by Claude	join semilattice	|
+Seminorm	stex	https://mathhub.info?a=smglom/functional-analysis&p=mod&m=seminorm&s=seminorm	medium	found by label and checked by Claude	seminorm	seminorm|
+Seminorm	wikidata	https://www.wikidata.org/wiki/Q1416088	medium	chosen by Claude	seminorm	
+Semiring	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=semiring&s=semiring	medium	found by label and checked by Claude	semiring	semiring|
+Semiring	wikidata	https://www.wikidata.org/wiki/Q1333055	medium	found by label and checked by Claude	semiring	
+Semiring__structure	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=semiring&s=semiring	medium	found by label and checked by Claude	semiring	semiring|
+Semiring__structure	wikidata	https://www.wikidata.org/wiki/Q1333055	medium	found by label and checked by Claude	semiring	
+SequentialSpace	wikidata	https://www.wikidata.org/wiki/Q2740469	medium	found by label and checked by Claude	sequential space	
+SetRel	stex	https://mathhub.info?a=smglom/sets&p=mod&m=relation&s=relation	medium	found by label and checked by Claude	relation	|
+SetRel	wikidata	https://www.wikidata.org/wiki/Q203066	medium	found by label and checked by Claude	finitary relation	
+Set__BijOn	stex	https://mathhub.info?a=smglom/sets&p=mod&m=bijective&s=bijection	medium	found by label and checked by Claude	bijection	|
+Set__Countable	wikidata	https://www.wikidata.org/wiki/Q66707394	medium	chosen by Claude	countable set	
+Set__Finite	stex	https://mathhub.info?a=smglom/sets&p=mod&m=finite-cardinality&s=finite	medium	chosen by Claude	finite	|
+Set__Finite	wikidata	https://www.wikidata.org/wiki/Q272404	medium	chosen by Claude	finite set	
+Set__Icc	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=interval&s=closed%20interval	low	chosen by Claude	closed interval	ccinterval|ii
+Set__Icc	wikidata	https://www.wikidata.org/wiki/Q185148	low	chosen by Claude	interval	
+Set__Infinite	stex	https://mathhub.info?a=smglom/sets&p=mod&m=finite-cardinality&s=infinite	medium	chosen by Claude	infinite	|
+Set__Infinite	wikidata	https://www.wikidata.org/wiki/Q205140	medium	chosen by Claude	infinite set	
+Set__Nonempty	stex	https://mathhub.info?a=smglom/sets&p=mod&m=emptyset&s=non-empty	medium	chosen by Claude	non-empty	|
+Set__PairwiseDisjoint	stex	https://mathhub.info?a=smglom/sets&p=mod&m=disjoint&s=pairwise%20disjoint	medium	found by label and checked by Claude	pairwise disjoint	|
+Set__extremePoints	wikidata	https://www.wikidata.org/wiki/Q1385465	medium	MathGloss, checked by Claude	extreme point	
+Set__image	stex	https://mathhub.info?a=smglom/sets&p=mod&m=image&s=image	medium	found by label and checked by Claude	image	image|i
+Set__image	wikidata	https://www.wikidata.org/wiki/Q860623	medium	found by label and checked by Claude	image	
+Set__indicator	wikidata	https://www.wikidata.org/wiki/Q371983	medium	chosen by Claude	indicator function	
+Set__preimage	stex	https://mathhub.info?a=smglom/sets&p=mod&m=image&s=preimage	medium	found by label and checked by Claude	preimage	PreImage|ii
+Set__preimage	wikidata	https://www.wikidata.org/wiki/Q5637899	medium	found by label and checked by Claude	preimage	
+Set__prod	wikidata	https://www.wikidata.org/wiki/Q173740	medium	chosen by Claude	Cartesian product	
+Set__range	stex	https://mathhub.info?a=smglom/sets&p=mod&m=range&s=range	medium	found by label and checked by Claude	range	|
+SheafOfModules	wikidata	https://www.wikidata.org/wiki/Q18695611	medium	found by label and checked by Claude	sheaf of modules	
+SimpleGraph	wikidata	https://www.wikidata.org/wiki/Q15838309	medium	found by label and checked by Claude	simple graph	
+SimpleGraph__Adj	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphadjacency&s=adjacent	medium	found by label and checked by Claude	adjacent	|
+SimpleGraph__Coloring	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=chromaticnumber&s=coloring	medium	found by label and checked by Claude	coloring	|
+SimpleGraph__Coloring	wikidata	https://www.wikidata.org/wiki/Q504843	medium	chosen by Claude	graph coloring	
+SimpleGraph__Connected	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphconnected&s=connected	medium	found by label and checked by Claude	connected	|
+SimpleGraph__Connected	wikidata	https://www.wikidata.org/wiki/Q230655	medium	found by label and checked by Claude	connected graph	
+SimpleGraph__ConnectedComponent	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphcomponent&s=connected%20component	medium	found by label and checked by Claude	connected component	|
+SimpleGraph__ConnectedComponent	wikidata	https://www.wikidata.org/wiki/Q91050456	medium	found by label and checked by Claude	connected component	
+SimpleGraph__EdgeLabeling	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=labeled-graph&s=edge%20labeling	medium	found by label and checked by Claude	edge labeling	|
+SimpleGraph__Hom	wikidata	https://www.wikidata.org/wiki/Q3385162	medium	found by label and checked by Claude	graph homomorphism	
+SimpleGraph__IsAcyclic	wikidata	https://www.wikidata.org/wiki/Q3115453	medium	found by label and checked by Claude	acyclic graph	
+SimpleGraph__IsBipartite	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=bipartite&s=bipartite	medium	found by label and checked by Claude	bipartite	|
+SimpleGraph__IsBipartite	wikidata	https://www.wikidata.org/wiki/Q174733	medium	found by label and checked by Claude	bipartite graph	
+SimpleGraph__IsHamiltonian	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=hamiltonian-path&s=Hamiltonian%20graph	medium	found by label and checked by Claude	Hamiltonian graph	|
+SimpleGraph__IsHamiltonian	wikidata	https://www.wikidata.org/wiki/Q18011235	medium	chosen by Claude	Hamiltonian graph	
+SimpleGraph__IsTree	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=tree&s=tree	medium	found by label and checked by Claude	tree	tree|
+SimpleGraph__IsTree	wikidata	https://www.wikidata.org/wiki/Q272735	medium	found by label and checked by Claude	tree	
+SimpleGraph__Iso	wikidata	https://www.wikidata.org/wiki/Q303100	medium	found by label and checked by Claude	graph isomorphism	
+SimpleGraph__LocallyLinear	wikidata	https://www.wikidata.org/wiki/Q61743757	medium	found by label and checked by Claude	locally linear graph	
+SimpleGraph__Path	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=path&s=path	medium	found by label and checked by Claude	path	|
+SimpleGraph__Path	wikidata	https://www.wikidata.org/wiki/Q1415372	medium	found by label and checked by Claude	path	
+SimpleGraph__Reachable	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=reachable&s=reachable	medium	found by label and checked by Claude	reachable	|
+SimpleGraph__Subgraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphsubgraph&s=subgraph	medium	found by label and checked by Claude	subgraph	subgraph|ii
+SimpleGraph__Subgraph	wikidata	https://www.wikidata.org/wiki/Q7631151	medium	found by label and checked by Claude	subgraph	
+SimpleGraph__Subgraph__IsMatching	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=matching&s=matching	medium	found by label and checked by Claude	matching	|
+SimpleGraph__Subgraph__IsMatching	wikidata	https://www.wikidata.org/wiki/Q1065144	medium	found by label and checked by Claude	matching	
+SimpleGraph__Subgraph__IsPerfectMatching	wikidata	https://www.wikidata.org/wiki/Q11451747	medium	found by label and checked by Claude	perfect matching	
+SimpleGraph__Walk	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=walk&s=walk	medium	found by label and checked by Claude	walk	|
+SimpleGraph__Walk	wikidata	https://www.wikidata.org/wiki/Q12776184	medium	found by label and checked by Claude	walk	
+SimpleGraph__Walk__IsCircuit	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=circuit&s=circuit	medium	found by label and checked by Claude	circuit	|
+SimpleGraph__Walk__IsCycle	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=cycle&s=cycle	medium	found by label and checked by Claude	cycle	|
+SimpleGraph__Walk__IsEulerian	wikidata	https://www.wikidata.org/wiki/Q9275357	medium	found by label and checked by Claude	Eulerian graph	
+SimpleGraph__Walk__IsHamiltonianCycle	wikidata	https://www.wikidata.org/wiki/Q9197353	medium	found by label and checked by Claude	Hamiltonian cycle	
+SimpleGraph__Walk__IsTrail	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=trail&s=trail	medium	found by label and checked by Claude	trail	|
+SimpleGraph__Walk__IsTrail	wikidata	https://www.wikidata.org/wiki/Q17455228	medium	found by label and checked by Claude	trail	
+SimpleGraph__Walk__length	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=walk&s=length	medium	found by label and checked by Claude	length	plen|i
+SimpleGraph__adjMatrix	wikidata	https://www.wikidata.org/wiki/Q727035	medium	chosen by Claude	adjacency matrix	
+SimpleGraph__chromaticNumber	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=chromaticnumber&s=chromatic%20number	medium	found by label and checked by Claude	chromatic number	chromaticnumber|i
+SimpleGraph__chromaticNumber	wikidata	https://www.wikidata.org/wiki/Q11756506	medium	found by label and checked by Claude	chromatic number	
+SimpleGraph__circulantGraph	wikidata	https://www.wikidata.org/wiki/Q5121633	medium	found by label and checked by Claude	circulant graph	
+SimpleGraph__completeGraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphcomplete&s=complete%20graph	medium	found by label and checked by Claude	complete graph	completegraph|i
+SimpleGraph__completeGraph	wikidata	https://www.wikidata.org/wiki/Q45715	medium	found by label and checked by Claude	complete graph	
+SimpleGraph__cycleGraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=path-graph&s=cycle%20graph	medium	found by label and checked by Claude	cycle graph	cyclegraph|i
+SimpleGraph__cycleGraph	wikidata	https://www.wikidata.org/wiki/Q622506	medium	found by label and checked by Claude	cycle graph	
+SimpleGraph__degree	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphvertexdegree&s=degree	medium	found by label and checked by Claude	degree	vertexdegree|i
+SimpleGraph__degree	wikidata	https://www.wikidata.org/wiki/Q383444	medium	found by label and checked by Claude	degree	
+SimpleGraph__edgeSet	wikidata	https://www.wikidata.org/wiki/Q124247109	medium	found by label and checked by Claude	edge set	
+SimpleGraph__girth	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphcycleparameters&s=girth	medium	found by label and checked by Claude	girth	girth|i
+SimpleGraph__girth	wikidata	https://www.wikidata.org/wiki/Q959831	medium	found by label and checked by Claude	girth	
+SimpleGraph__lineGraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=graphlinegraph&s=linegraph	medium	found by label and checked by Claude	linegraph	linegraph|i
+SimpleGraph__lineGraph	wikidata	https://www.wikidata.org/wiki/Q1378376	medium	found by label and checked by Claude	line graph	
+SimpleGraph__pathGraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=path-graph&s=path%20graph	medium	found by label and checked by Claude	path graph	pathgraph|i
+SimpleGraph__pathGraph	wikidata	https://www.wikidata.org/wiki/Q917421	medium	found by label and checked by Claude	path graph	
+SimpleGraph__starGraph	wikidata	https://www.wikidata.org/wiki/Q2589168	medium	found by label and checked by Claude	star graph	
+SimplyConnectedSpace	wikidata	https://www.wikidata.org/wiki/Q912058	medium	found by label and checked by Claude	simply connected space	
+SpecialLinearGroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=special-linear-group&s=special%20linear%20group	medium	found by label and checked by Claude	special linear group	SLgroup|ii
+SpecialLinearGroup	wikidata	https://www.wikidata.org/wiki/Q2140900	medium	found by label and checked by Claude	special linear group	
+SpectralSpace	wikidata	https://www.wikidata.org/wiki/Q7575210	medium	found by label and checked by Claude	spectral space	
+Squarefree	wikidata	https://www.wikidata.org/wiki/Q50706	medium	chosen by Claude	square-free integer	
+StarRing	wikidata	https://www.wikidata.org/wiki/Q2836000	low	chosen by Claude	*-algebra	
+Std__Antisymm	stex	https://mathhub.info?a=smglom/sets&p=mod&m=symmetric&s=antisymmetric	medium	found by label and checked by Claude	antisymmetric	|
+Std__Asymm	stex	https://mathhub.info?a=smglom/sets&p=mod&m=symmetric&s=asymmetric	medium	found by label and checked by Claude	asymmetric	|
+Std__Irrefl	stex	https://mathhub.info?a=smglom/sets&p=mod&m=reflexive&s=irreflexive	medium	found by label and checked by Claude	irreflexive	|
+Std__Refl	stex	https://mathhub.info?a=smglom/sets&p=mod&m=reflexive&s=reflexive	medium	found by label and checked by Claude	reflexive	|
+Std__Refl	wikidata	https://www.wikidata.org/wiki/Q621850	medium	found by label and checked by Claude	reflexive relation	
+Std__Symm	stex	https://mathhub.info?a=smglom/sets&p=mod&m=symmetric&s=symmetric	medium	found by label and checked by Claude	symmetric	|
+Std__Symm	wikidata	https://www.wikidata.org/wiki/Q621461	medium	found by label and checked by Claude	symmetric relation	
+Std__Total	stex	https://mathhub.info?a=smglom/sets&p=mod&m=total-relation&s=total	medium	found by label and checked by Claude	total	|
+StoneCech	wikidata	https://www.wikidata.org/wiki/Q2033899	medium	chosen by Claude	Stone–Čech compactification	
+StrictConvex	wikidata	https://www.wikidata.org/wiki/Q916093	low	found by label and checked by Claude	strictly convex space	
+Subalgebra	wikidata	https://www.wikidata.org/wiki/Q629933	medium	found by label and checked by Claude	subalgebra	
+Subgroup	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=subgroup&s=subgroup	medium	found by label and checked by Claude	subgroup	subgroup|ii
+Subgroup	wikidata	https://www.wikidata.org/wiki/Q466109	medium	MathGloss, checked by Claude	subgroup	
+Subgroup__Normal	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=normal-subgroup&s=normal%20subgroup	medium	chosen by Claude	normal subgroup	nsubgrp|ii
+Subgroup__Normal	wikidata	https://www.wikidata.org/wiki/Q743179	medium	MathGloss, checked by Claude	normal subgroup	
+Subgroup__center	wikidata	https://www.wikidata.org/wiki/Q1195852	medium	found by label and checked by Claude	center	
+Subgroup__centralizer	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=centralizer&s=centralizer	medium	found by label and checked by Claude	centralizer	centralizer|ii
+Subgroup__centralizer	wikidata	https://www.wikidata.org/wiki/Q190629	medium	found by label and checked by Claude	centralizer	
+Subgroup__index	wikidata	https://www.wikidata.org/wiki/Q1464168	medium	chosen by Claude	index of a subgroup	
+Subgroup__lowerCentralSeries	wikidata	https://www.wikidata.org/wiki/Q109314515	medium	found by label and checked by Claude	lower central series	
+Subgroup__normalizer	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=normalizer&s=normalizer	medium	found by label and checked by Claude	normalizer	normalizer|ii
+Subgroup__normalizer	wikidata	https://www.wikidata.org/wiki/Q1761121	medium	found by label and checked by Claude	normalizer	
+Submodule	wikidata	https://www.wikidata.org/wiki/Q2498094	medium	found by label and checked by Claude	submodule	
+Submodule__IsOrtho	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=orthogonal-orthonormal-vector&s=orthogonal	medium	found by label and checked by Claude	orthogonal	orthogonal|ii
+Submodule__IsOrtho	wikidata	https://www.wikidata.org/wiki/Q215067	medium	found by label and checked by Claude	orthogonality	
+Submodule__IsPrincipal	wikidata	https://www.wikidata.org/wiki/Q44382	medium	found by label and checked by Claude	principal ideal	
+Submodule__orthogonal	wikidata	https://www.wikidata.org/wiki/Q1780921	medium	MathGloss, checked by Claude	orthogonal complement	
+Submodule__span	wikidata	https://www.wikidata.org/wiki/Q209812	medium	found by label and checked by Claude	linear span	
+Submonoid	wikidata	https://www.wikidata.org/wiki/Q121499459	medium	found by label and checked by Claude	submonoid	
+Subrepresentation	wikidata	https://www.wikidata.org/wiki/Q55648664	medium	found by label and checked by Claude	subrepresentation	
+Subring	wikidata	https://www.wikidata.org/wiki/Q929536	medium	MathGloss, checked by Claude	subring	
+Subsingleton	wikidata	https://www.wikidata.org/wiki/Q1165112	low	chosen by Claude	singleton	
+Subspace	wikidata	https://www.wikidata.org/wiki/Q728435	medium	MathGloss, checked by Claude	linear subspace	
+Summable	wikidata	https://www.wikidata.org/wiki/Q1211057	low	chosen by Claude	convergent series	
+Sylow	wikidata	https://www.wikidata.org/wiki/Q78269866	medium	found by label and checked by Claude	Sylow subgroup	
+SymmetricAlgebra	wikidata	https://www.wikidata.org/wiki/Q1052674	medium	found by label and checked by Claude	symmetric algebra	
+SymmetricPower	wikidata	https://www.wikidata.org/wiki/Q55643402	medium	found by label and checked by Claude	symmetric power	
+T0Space	wikidata	https://www.wikidata.org/wiki/Q1148924	medium	chosen by Claude	Kolmogorov space	
+T1Space	wikidata	https://www.wikidata.org/wiki/Q284347	medium	chosen by Claude	T1 space	
+T2Space	stex	https://mathhub.info?a=smglom/topology&p=mod&m=Hausdorff-topology&s=Hausdorff%20space	medium	found by label and checked by Claude	Hausdorff space	hausdorffspace|
+T2Space	wikidata	https://www.wikidata.org/wiki/Q326908	medium	found by label and checked by Claude	Hausdorff space	
+TangentSpace	wikidata	https://www.wikidata.org/wiki/Q909601	medium	found by label and checked by Claude	tangent space	
+TendstoUniformlyOn	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=uniform-convergence&s=uniformly%20convergent	medium	found by label and checked by Claude	uniformly convergent	|
+TensorAlgebra	wikidata	https://www.wikidata.org/wiki/Q2296021	medium	found by label and checked by Claude	tensor algebra	
+TensorPower	wikidata	https://www.wikidata.org/wiki/Q77977447	medium	found by label and checked by Claude	tensor power	
+TensorProduct	wikidata	https://www.wikidata.org/wiki/Q1163016	medium	found by label and checked by Claude	tensor product	
+TopCat	wikidata	https://www.wikidata.org/wiki/Q2000555	medium	found by label and checked by Claude	category of topological spaces	
+TopCat__Presheaf	wikidata	https://www.wikidata.org/wiki/Q7241077	medium	found by label and checked by Claude	presheaf	
+TopCat__Presheaf___u393_germ	wikidata	https://www.wikidata.org/wiki/Q2520842	medium	found by label and checked by Claude	germ	
+TopCat__Presheaf__stalk	wikidata	https://www.wikidata.org/wiki/Q17103642	medium	found by label and checked by Claude	stalk	
+TopologicalSpace	stex	https://mathhub.info?a=smglom/topology&p=mod&m=open-set-topology&s=topological%20space	medium	found by label and checked by Claude	topological space	topspace|
+TopologicalSpace	wikidata	https://www.wikidata.org/wiki/Q179899	medium	found by label and checked by Claude	topological space	
+TopologicalSpace__MetrizableSpace	stex	https://mathhub.info?a=smglom/functional-analysis&p=mod&m=topvr-metrizable&s=metrizable	medium	found by label and checked by Claude	metrizable	|
+TopologicalSpace__MetrizableSpace	wikidata	https://www.wikidata.org/wiki/Q1194053	medium	found by label and checked by Claude	metrizable space	
+TopologicalSpace__SeparableSpace	wikidata	https://www.wikidata.org/wiki/Q680081	medium	found by label and checked by Claude	separable space	
+Topology__IsConstructible	wikidata	https://www.wikidata.org/wiki/Q3366885	medium	found by label and checked by Claude	constructible set	
+Topology__IsEmbedding	wikidata	https://www.wikidata.org/wiki/Q980509	low	found by label and checked by Claude	embedding	
+Topology__RelCWComplex	wikidata	https://www.wikidata.org/wiki/Q189061	medium	found by label and checked by Claude	CW complex	
+TotallyBounded	wikidata	https://www.wikidata.org/wiki/Q1362228	medium	found by label and checked by Claude	totally bounded space	
+TotallyDisconnectedSpace	stex	https://mathhub.info?a=smglom/topology&p=mod&m=totallydisconnectedspace&s=totally%20disconnected	medium	found by label and checked by Claude	totally disconnected	totallydisconnected|
+TotallyDisconnectedSpace	wikidata	https://www.wikidata.org/wiki/Q1544261	medium	found by label and checked by Claude	totally disconnected space	
+Transcendental	wikidata	https://www.wikidata.org/wiki/Q173091	low	found by label and checked by Claude	transcendental number	
+TwoSidedIdeal	stex	https://mathhub.info?a=smglom/algebra&p=mod&m=ideal&s=ideal	medium	found by label and checked by Claude	ideal	|
+TwoSidedIdeal	wikidata	https://www.wikidata.org/wiki/Q91666887	medium	found by label and checked by Claude	two-sided ideal	
+Ultrafilter	stex	https://mathhub.info?a=smglom/sets&p=mod&m=ultrafilter&s=ultrafilter	medium	found by label and checked by Claude	ultrafilter	|
+Ultrafilter	wikidata	https://www.wikidata.org/wiki/Q106671513	medium	found by label and checked by Claude	Ultrafilter	
+Uncountable	stex	https://mathhub.info?a=smglom/sets&p=mod&m=countable&s=uncountable	medium	found by label and checked by Claude	uncountable	|
+Uncountable	wikidata	https://www.wikidata.org/wiki/Q1128796	medium	found by label and checked by Claude	uncountable set	
+UniformContinuous	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=uniform-continuity&s=uniformly%20continuous	medium	found by label and checked by Claude	uniformly continuous	|
+UniformContinuous	wikidata	https://www.wikidata.org/wiki/Q741865	medium	chosen by Claude	uniform continuity	
+UniformEquiv	wikidata	https://www.wikidata.org/wiki/Q2789884	medium	found by label and checked by Claude	uniform isomorphism	
+UniformSpace__Completion	wikidata	https://www.wikidata.org/wiki/Q3685258	low	found by label and checked by Claude	completion	
+Union__union	stex	https://mathhub.info?a=smglom/sets&p=mod&m=union&s=union	medium	found by label and checked by Claude	union	union|a
+Union__union	wikidata	https://www.wikidata.org/wiki/Q185359	medium	chosen by Claude	union	
+UniqueFactorizationMonoid	wikidata	https://www.wikidata.org/wiki/Q1052579	medium	MathGloss, checked by Claude	unique factorization domain	
+UniversalEnvelopingAlgebra	wikidata	https://www.wikidata.org/wiki/Q1673406	medium	found by label and checked by Claude	universal enveloping algebra	
+UpperHalfPlane	wikidata	https://www.wikidata.org/wiki/Q3258885	medium	chosen by Claude	upper half-plane	
+UpperSet	stex	https://mathhub.info?a=smglom/sets&p=mod&m=updownset&s=upset	medium	found by label and checked by Claude	upset	|
+UpperSet	wikidata	https://www.wikidata.org/wiki/Q2528262	medium	found by label and checked by Claude	upper set	
+Valuation	wikidata	https://www.wikidata.org/wiki/Q852757	medium	chosen by Claude	valuation	
+ValuationRing	wikidata	https://www.wikidata.org/wiki/Q12013681	medium	chosen by Claude	valuation ring	
+VectorBundle	wikidata	https://www.wikidata.org/wiki/Q658429	medium	chosen by Claude	vector bundle	
+VectorFourier__fourierIntegral	wikidata	https://www.wikidata.org/wiki/Q6520159	medium	chosen by Claude	Fourier transform	
+WeierstrassCurve__Affine__CoordinateRing	wikidata	https://www.wikidata.org/wiki/Q124681045	medium	found by label and checked by Claude	coordinate ring	
+WeierstrassCurve__IsElliptic	wikidata	https://www.wikidata.org/wiki/Q268493	low	chosen by Claude	elliptic curve	
+WellFoundedLT	wikidata	https://www.wikidata.org/wiki/Q93527428	medium	found by label and checked by Claude	well-founded order	
+WittVector	wikidata	https://www.wikidata.org/wiki/Q1756171	medium	chosen by Claude	Witt vector	
+WittVector__Isocrystal	wikidata	https://www.wikidata.org/wiki/Q6085547	medium	found by label and checked by Claude	Isocrystal	
+ZSpan__fundamentalDomain	wikidata	https://www.wikidata.org/wiki/Q1474108	low	found by label and checked by Claude	fundamental domain	
+affineSpan	wikidata	https://www.wikidata.org/wiki/Q382504	medium	MathGloss, checked by Claude	affine hull	
+alternatingGroup	wikidata	https://www.wikidata.org/wiki/Q438814	medium	MathGloss, checked by Claude	alternating group	
+and	wikidata	https://www.wikidata.org/wiki/Q191081	medium	chosen by Claude	logical conjunction	
+atlas	stex	https://mathhub.info?a=smglom/manifolds&p=mod&m=atlas&s=atlas	medium	found by label and checked by Claude	atlas	|
+atlas	wikidata	https://www.wikidata.org/wiki/Q1303310	medium	found by label and checked by Claude	atlas	
+cantorSet	wikidata	https://www.wikidata.org/wiki/Q273188	medium	found by label and checked by Claude	Cantor set	
+cfc	wikidata	https://www.wikidata.org/wiki/Q1474584	low	chosen by Claude	functional calculus	
+closure	stex	https://mathhub.info?a=smglom/topology&p=mod&m=closureinterior&s=closure	medium	found by label and checked by Claude	closure	closure|i
+closure	wikidata	https://www.wikidata.org/wiki/Q320346	medium	found by label and checked by Claude	closure	
+commutator	wikidata	https://www.wikidata.org/wiki/Q522216	medium	chosen by Claude	commutator subgroup	
+completeBipartiteGraph	stex	https://mathhub.info?a=smglom/graphs&p=mod&m=complete-bipartite-graph&s=complete%20bipartite%20graph	medium	found by label and checked by Claude	complete bipartite graph	completebipartitegraph|ii
+completeBipartiteGraph	wikidata	https://www.wikidata.org/wiki/Q913598	medium	found by label and checked by Claude	complete bipartite graph	
+connectedComponent	stex	https://mathhub.info?a=smglom/topology&p=mod&m=connected-component&s=connected%20component	medium	found by label and checked by Claude	connected component	|
+connectedComponent	wikidata	https://www.wikidata.org/wiki/Q91050456	medium	found by label and checked by Claude	connected component	
+convexHull	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=convexhull&s=convex%20hull	medium	found by label and checked by Claude	convex hull	|
+convexHull	wikidata	https://www.wikidata.org/wiki/Q1138624	medium	found by label and checked by Claude	convex hull	
+crossProduct	stex	https://mathhub.info?a=smglom/linear-algebra&p=mod&m=crossproduct&s=cross%20product	medium	found by label and checked by Claude	cross product	crossproduct|ii
+crossProduct	wikidata	https://www.wikidata.org/wiki/Q178192	medium	MathGloss, checked by Claude	cross product	
+deriv	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=derivative&s=derivativeat	low	chosen by Claude	derivativeat	derivativeat|ii
+deriv	wikidata	https://www.wikidata.org/wiki/Q29175	medium	chosen by Claude	derivative	
+derivedSet	wikidata	https://www.wikidata.org/wiki/Q322340	medium	found by label and checked by Claude	derived set	
+dimH	wikidata	https://www.wikidata.org/wiki/Q565186	medium	chosen by Claude	Hausdorff dimension	
+div	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=arithmetics&s=division	low	chosen by Claude	division	adivide|ii
+div	wikidata	https://www.wikidata.org/wiki/Q1226939	medium	chosen by Claude	division	
+divide	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=divisor&s=divisor	medium	chosen by Claude	divisor	divisor|ii
+divide	wikidata	https://www.wikidata.org/wiki/Q50708	medium	chosen by Claude	divisor	
+even	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=odd-and-even&s=even	medium	found by label and checked by Claude	even	|
+even	wikidata	https://www.wikidata.org/wiki/Q13366104	medium	found by label and checked by Claude	even number	
+factorial	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=factorial&s=factorial	medium	found by label and checked by Claude	factorial	factorial|i
+factorial	wikidata	https://www.wikidata.org/wiki/Q120976	medium	found by label and checked by Claude	factorial	
+fderiv	wikidata	https://www.wikidata.org/wiki/Q1305350	medium	chosen by Claude	Fréchet derivative	
+fourierCoeff	wikidata	https://www.wikidata.org/wiki/Q179467	medium	chosen by Claude	Fourier series	
+frobenius	wikidata	https://www.wikidata.org/wiki/Q769124	medium	MathGloss, checked by Claude	Frobenius endomorphism	
+frontier	wikidata	https://www.wikidata.org/wiki/Q875399	medium	found by label and checked by Claude	boundary	
+gaussSum	wikidata	https://www.wikidata.org/wiki/Q526221	medium	chosen by Claude	Gauss sum	
+gcd	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=greatestcommondivisor&s=gcd	medium	chosen by Claude	gcd	greatestcommondivisor|a
+gcd	wikidata	https://www.wikidata.org/wiki/Q131752	medium	chosen by Claude	greatest common divisor	
+gradient	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=gradient&s=gradient	medium	found by label and checked by Claude	gradient	gradient|i
+gradient	wikidata	https://www.wikidata.org/wiki/Q173582	medium	found by label and checked by Claude	gradient	
+groupCohomology	wikidata	https://www.wikidata.org/wiki/Q1408937	medium	found by label and checked by Claude	group cohomology	
+iff	wikidata	https://www.wikidata.org/wiki/Q949972	medium	chosen by Claude	if and only if	
+imaginaryPart	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=complexnumbers&s=imaginary%20part	low	found by label and checked by Claude	imaginary part	imagpart|i
+interior	stex	https://mathhub.info?a=smglom/topology&p=mod&m=closureinterior&s=interior	medium	found by label and checked by Claude	interior	interior|i
+interior	wikidata	https://www.wikidata.org/wiki/Q862761	medium	found by label and checked by Claude	interior	
+intervalIntegral	wikidata	https://www.wikidata.org/wiki/Q80091	low	chosen by Claude	integral	
+irreducibleComponent	wikidata	https://www.wikidata.org/wiki/Q6073574	medium	found by label and checked by Claude	irreducible component	
+isotypicComponent	wikidata	https://www.wikidata.org/wiki/Q17098238	medium	found by label and checked by Claude	Isotypic component	
+iteratedDeriv	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=nderivative&s=nderivativeat	medium	chosen by Claude	nderivativeat	nderivativeat|iii
+iteratedDeriv	wikidata	https://www.wikidata.org/wiki/Q29175	low	chosen by Claude	derivative	
+jacobiSym	wikidata	https://www.wikidata.org/wiki/Q241015	medium	chosen by Claude	Jacobi symbol	
+killingForm	wikidata	https://www.wikidata.org/wiki/Q634557	medium	found by label and checked by Claude	Killing form	
+legendreSym	wikidata	https://www.wikidata.org/wiki/Q748339	medium	chosen by Claude	Legendre symbol	
+liouvilleNumber	stex	https://mathhub.info?a=smglom/analysis&p=mod&m=liouvillenumber&s=Liouville%20number	medium	found by label and checked by Claude	Liouville number	|
+lowerBounds	wikidata	https://www.wikidata.org/wiki/Q12254923	medium	chosen by Claude	lower bound	
+minpoly	wikidata	https://www.wikidata.org/wiki/Q1163608	medium	MathGloss, checked by Claude	minimal polynomial	
+minus	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=arithmetics&s=subtraction	low	chosen by Claude	subtraction	aminus|a
+minus	wikidata	https://www.wikidata.org/wiki/Q40754	medium	chosen by Claude	subtraction	
+multiplicity	wikidata	https://www.wikidata.org/wiki/Q2228257	low	found by label and checked by Claude	multiplicity	
+nhds	wikidata	https://www.wikidata.org/wiki/Q2478475	medium	chosen by Claude	neighborhood	
+nilradical	wikidata	https://www.wikidata.org/wiki/Q3341881	medium	chosen by Claude	nilradical of a ring	
+not	wikidata	https://www.wikidata.org/wiki/Q190558	medium	chosen by Claude	logical negation	
+odd	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=odd-and-even&s=odd	medium	found by label and checked by Claude	odd	|
+odd	wikidata	https://www.wikidata.org/wiki/Q13366129	medium	found by label and checked by Claude	odd number	
+or	wikidata	https://www.wikidata.org/wiki/Q1651704	medium	chosen by Claude	logical disjunction	
+orderOf	wikidata	https://www.wikidata.org/wiki/Q589491	medium	chosen by Claude	order	
+padicValNat	wikidata	https://www.wikidata.org/wiki/Q4008396	low	chosen by Claude	p-adic valuation	
+padicValRat	wikidata	https://www.wikidata.org/wiki/Q4008396	medium	chosen by Claude	p-adic valuation	
+pathComponent	stex	https://mathhub.info?a=smglom/topology&p=mod&m=path-connected&s=path%20component	medium	found by label and checked by Claude	path component	|
+plus	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=arithmetics&s=addition	low	chosen by Claude	addition	aplus|a
+plus	wikidata	https://www.wikidata.org/wiki/Q32043	medium	chosen by Claude	addition	
+pow	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=arithmetics&s=exponentiation	low	chosen by Claude	exponentiation	power|ii
+pow	wikidata	https://www.wikidata.org/wiki/Q33456	medium	chosen by Claude	exponentiation	
+powerset	stex	https://mathhub.info?a=smglom/sets&p=mod&m=powerset&s=power%20set	medium	found by label and checked by Claude	power set	powerset|i
+powerset	wikidata	https://www.wikidata.org/wiki/Q205170	medium	chosen by Claude	power set	
+prime	stex	https://mathhub.info?a=smglom/primes&p=mod&m=primenumber&s=prime%20number	medium	found by label and checked by Claude	prime number	|
+prime	wikidata	https://www.wikidata.org/wiki/Q49008	medium	chosen by Claude	prime number	
+realPart	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=complexnumbers&s=real%20part	low	found by label and checked by Claude	real part	realpart|i
+reesAlgebra	wikidata	https://www.wikidata.org/wiki/Q7306976	medium	found by label and checked by Claude	Rees algebra	
+riemannZeta	wikidata	https://www.wikidata.org/wiki/Q187235	medium	chosen by Claude	Riemann zeta function	
+ringKrullDim	wikidata	https://www.wikidata.org/wiki/Q1225713	medium	chosen by Claude	Krull dimension	
+segment	stex	https://mathhub.info?a=smglom/geometry&p=mod&m=order-geometry&s=segment	medium	found by label and checked by Claude	segment	segment|ii
+spectralRadius	wikidata	https://www.wikidata.org/wiki/Q249748	medium	found by label and checked by Claude	spectral radius	
+spectrum	wikidata	https://www.wikidata.org/wiki/Q7575269	medium	found by label and checked by Claude	spectrum	
+spinGroup	wikidata	https://www.wikidata.org/wiki/Q2031467	medium	found by label and checked by Claude	spin group	
+starRingEnd	wikidata	https://www.wikidata.org/wiki/Q381040	medium	chosen by Claude	complex conjugate	
+symmDiff	stex	https://mathhub.info?a=smglom/sets&p=mod&m=setdiff&s=symmetric%20difference	medium	chosen by Claude	symmetric difference	symdiff|ii
+symmDiff	wikidata	https://www.wikidata.org/wiki/Q1147242	medium	chosen by Claude	symmetric difference	
+times	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=arithmetics&s=multiplication	low	chosen by Claude	multiplication	atimes|a
+times	wikidata	https://www.wikidata.org/wiki/Q40276	medium	chosen by Claude	multiplication	
+tsum	wikidata	https://www.wikidata.org/wiki/Q170198	medium	chosen by Claude	series	
+unitInterval	stex	https://mathhub.info?a=smglom/calculus&p=mod&m=interval&s=unit%20interval	medium	found by label and checked by Claude	unit interval	unitint|
+upperBounds	wikidata	https://www.wikidata.org/wiki/Q42866132	medium	chosen by Claude	upper bound	
