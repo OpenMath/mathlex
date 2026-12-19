@@ -2,7 +2,13 @@
 Towards a lexical resource for mathematical languages
 
 
-## Browser
+## Index and browser
+
+[mathlex-index.html](https://openmath.github.io/mathlex/mathlex-index.html) lists all entries in alphabetical order, on static pages in `index/`.
+Each entry shows its id and its wordings in all languages; the other information and the links open under "Details and links".
+After a change of the data, make the pages again:
+
+    python3 scripts/index_html.py
 
 [mathlex-browser.html](https://openmath.github.io/mathlex/mathlex-browser.html) shows the entries with their wordings in all languages,
 the other information and the links on demand, and a search. An entry has its own address, such as `mathlex-browser.html#mathlib:Group`.
@@ -35,6 +41,7 @@ Corrections to the alignments go to `from-mathlib/alignments.tsv`, and correctio
 (with `mathlib-informath` and `informath` beside this directory):
 
     python3 scripts/from_mathlib.py
+    python3 scripts/index_html.py
 
 This is enough when only wordings or alignments have changed. The Lean types are in `from-mathlib/lean-types.jsonl.gz`.
 When mathlib-informath has new constants (the script warns about them) or a new Mathlib, make that file again first,
