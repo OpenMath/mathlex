@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathlex browser</title>
+<!-- Reads from-mathlib/mathlib.jsonl.gz, made by scripts/from_mathlib.py.
+     Locally: python3 -m http.server, then http://localhost:8000/mathlex-browser.html -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#11151b);--ink:light-dark(#14181f,#e6e9ee);--soft:light-dark(#59616e,#9ba5b3);
+  --line:light-dark(#d9dee5,#2b323c);--field:light-dark(#f3f5f8,#1a2028);
+  --head:light-dark(#0b4f8a,#0c3558);--link:light-dark(#0b4f8a,#7fbcf0);--arg:light-dark(#b3122a,#ff93a0)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a{color:var(--link)}
+code,.id{font-family:ui-monospace,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:.9em;overflow-wrap:anywhere}
+header{background:var(--head);color:#fff;padding:20px max(16px,4vw)}
+header h1{margin:0;font-size:30px;line-height:1.1}
+header p{margin:6px 0 0;max-width:72ch}
+header a{color:inherit}
+.tools{position:sticky;top:0;z-index:1;background:var(--field);border-bottom:1px solid var(--line);
+  padding:10px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+input[type=search]{flex:1 1 260px}
+input[type=search],select,button{font:inherit;min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+main{padding:8px max(16px,4vw) 40px;max-width:1200px}
+#count{margin:8px 0;color:var(--soft)}
+article{border-bottom:1px solid var(--line);padding:14px 0}
+.id{font-weight:600;font-size:1em;margin:0 0 4px}
+.id a{color:inherit;text-decoration:none}.id a:hover{text-decoration:underline}
+dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:2px 12px}
+dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.arg{color:var(--arg)}
+.none{color:var(--soft)}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--link);width:fit-content;padding:4px 0}
+.more{background:var(--field);border-radius:6px;padding:12px 14px;margin-top:4px}
+.more dl{grid-template-columns:11em minmax(0,1fr);gap:8px 14px}
+.more dl dl{grid-template-columns:5.5em minmax(0,1fr);gap:2px 12px}
+.more h3{font-size:1em;margin:16px 0 6px}.more h3:first-child{margin-top:0}
+.more code{white-space:pre-wrap}
+.note{color:var(--soft);font-size:.9em}
+.math{display:inline-block;margin-right:1.2em}
+nav{display:flex;gap:10px;align-items:center;padding-top:16px;flex-wrap:wrap}
+nav[hidden]{display:none}
+@media(max-width:600px){.more dl{grid-template-columns:minmax(0,1fr);gap:0}.more dl>dd{margin-bottom:8px}.more dl dl>dd{margin-bottom:0}.tools{position:static}}
+</style>
+</head>
+<body>
+<header>
+<h1>Mathlex browser</h1>
+<p>Mathematical concepts from Lean's Mathlib and how to say them in five languages. Most wordings are made by rule and not reviewed: each entry tells its confidence.
+<a href="https://github.com/OpenMath/mathlex#data-from-mathlib">About the data</a></p>
+</header>
+<form class="tools" id="tools" role="search">
+<input type="search" id="q" placeholder="Search names and wordings in any language" aria-label="Search" autocomplete="off">
+<select id="conf" aria-label="Confidence of the wording"><option value="">any confidence</option><option value="high">high confidence</option><option value="medium">medium confidence</option><option value="low">low confidence</option></select>
+<select id="has" aria-label="Information available"><option value="">all entries</option><option value="wikidata">with Wikidata link</option><option value="stex">with sTeX link</option><option value="latex">with LaTeX</option><option value="nowords">without any wording</option><option value="noSwe">without Swedish</option></select>
+<button type="button" id="all" aria-pressed="false">Show all details</button>
+</form>
+<main>
+<p id="count" role="status">Loading the entries…</p>
+<div id="list"></div>
+<nav id="pager" aria-label="Pages" hidden><button type="button" id="prev">Previous</button><span id="page"></span><button type="button" id="next">Next</button></nav>
+</main>
+<script>
+{
+const DATA = 'from-mathlib/mathlib.jsonl', PER_PAGE = 50
+const LANGS = {Eng: 'English', Fre: 'French', Ger: 'German', Swe: 'Swedish', Cze: 'Czech'}
+const DATABASES = {lean: 'Mathlib documentation', 'mathlib-informath': 'mathlib-informath', informath: 'Informath', wikidata: 'Wikidata', stex: 'sTeX (SMGloM)',
+  stacks: 'Stacks project', oeis: 'OEIS', kerodon: 'Kerodon', dlmf: 'DLMF', 'pibase-topology': 'π-Base'}
+const $ = id => document.getElementById(id)
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`)
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+const entries = [], byId = new Map()
+let found = [], page = 0, loaded = false, allOpen = false
+
+// ---------------------------------------------------------------- one entry
+const args = s => esc(s).replace(/#(\d+)/g, '<span class="arg">#$1</span>').replace(/&<span class="arg">#(\d+)<\/span>;/g, '&#$1;')
+const code = s => `<code>${esc(s)}</code>`
+const row = (label, html) => html ? `<dt>${label}</dt><dd>${html}</dd>` : ''
+const wordings = x => {
+  const ex = x.gf_examples || {}, has = Object.keys(LANGS).filter(l => ex[l])
+  if (!has.length) return '<p class="none">no wording, only a symbolic form</p>'
+  return `<dl>${Object.entries(LANGS).map(([l, name]) =>
+    `<dt>${name}</dt>` + (ex[l] ? `<dd lang="${{Eng: 'en', Fre: 'fr', Ger: 'de', Swe: 'sv', Cze: 'cs'}[l]}">${args(ex[l])}</dd>` : '<dd class="none">–</dd>')).join('')}</dl>`
+}
+const math = s => `<span class="math" data-tex="${esc(s)}"></span>${code(s)}`
+const gf = x => row('Category', x.gf_cat && code(x.gf_cat)) + row('Function', x.gf_fun && code(x.gf_fun)) +
+  row('Arguments used', x.gf_profile && (x.gf_profile.map(i => `<span class="arg">#${esc(i)}</span>`).join(', ') || 'none')) +
+  row('Tree of the example', x.gf_examples?.abstract && code(x.gf_examples.abstract))
+function link(db, url, why) {
+  if (!/^https?:\/\//.test(url)) return ''
+  const label = db === 'wikidata' ? url.split('/').pop() : db === 'stex' ? decodeURIComponent(url.replace(/^.*[?&]a=([^&]*).*[?&]m=([^&]*).*[?&]s=([^&]*).*$/, '$1/$2?$3'))
+    : db === 'lean' || db === 'mathlib-informath' ? decodeURIComponent(url.split('#').pop()) : db === 'informath' ? 'symbol table' : url.split('/').pop()
+  return row(esc(DATABASES[db] || db), `<a href="${esc(url)}">${esc(label)}</a>${why ? ` <span class="note">${esc(why)}</span>` : ''}`)
+}
+const details = e => `<h3>Links</h3><dl>${Object.keys({...DATABASES, ...e.alignments}).filter(db => e.alignments[db])
+    .map(db => link(db, e.alignments[db], e.alignment_confidence?.[db])).join('')}</dl>
+  <h3>Entry</h3><dl>${row('Status', esc(e.status))}${row('LaTeX', [e.latex, ...(e.latex_variants || [])].filter(Boolean).map(math).join('<br>'))}
+    ${row('Derived', e.derived && `${code(e.derived)} of ${code(e.name)}`)}</dl>
+  <h3>Lean</h3><dl>${row('Name', code(e.name))}${row('Type', e.lean_type && code(e.lean_type))}</dl>
+  <h3>Dedukti</h3><dl>${row('Name', code(e.dk_name))}${row('Type', e.dk_type && code(e.dk_type))}${row('Definition', e.dk_def && code(e.dk_def))}</dl>
+  ${e.gf_fun ? `<h3>GF</h3><dl>${gf(e)}</dl>` : ''}
+  ${(e.gf_variants || []).map(v => `<h3>Variant</h3><dl>${row('Wording', wordings(v))}${gf(v)}</dl>`).join('')}
+  ${e.stex_macro || e.stex_sig ? `<h3>sTeX</h3><dl>${row('Macro', e.stex_macro && code(e.stex_macro))}${row('Signature', e.stex_sig && code(e.stex_sig))}</dl>` : ''}`
+const article = e => `<article><h2 class="id"><a href="#${esc(encodeURIComponent(e.id))}" title="Link to this entry">${esc(e.id)}</a></h2>
+  ${wordings(e)}<details data-id="${esc(e.id)}"><summary>Details and links</summary><div class="more"></div></details></article>`
+
+function fill(d) {                  // the details are made when first opened
+  const box = d.querySelector('.more')
+  if (box.childElementCount) return
+  box.innerHTML = details(byId.get(d.dataset.id))
+  for (const m of box.querySelectorAll('[data-tex]')) {
+    // the arguments #1, #2 are not TeX outside macro definitions
+    const tex = m.dataset.tex.replace(/#(\d+)/g, '{\\#$1}')
+    try { katex.render(tex, m) } catch { m.remove() }
+  }
+}
+
+// ---------------------------------------------------------------- search
+function search() {
+  const id = decodeId(), q = fold($('q').value.trim()), words = q.split(/\s+/).filter(Boolean)
+  const conf = $('conf').value, has = $('has').value
+  if (id) { found = byId.has(id) ? [byId.get(id)] : []; return }
+  found = entries.filter(e => (!conf || e.conf === conf) && (!has ||
+    (has === 'latex' ? e.latex : has === 'nowords' ? !e.gf_examples.Eng : has === 'noSwe' ? !e.gf_examples.Swe : e.alignments[has])) &&
+    words.every(w => e.text.includes(w)))
+  if (!q) return
+  // first the name sought, then the wordings that are just the words sought, then those with them as whole words
+  const rank = e => {
+    const t = e.text.split('\n')
+    if (t[0] === q || t[0] === 'mathlib:' + q || t[1] === q) return -1
+    if (t.some(s => s === q || s.replace(/^#1 (is|est|ist|ar|je) (an?|une?|eine?|en|ett) |#\d+/g, '').trim() === q)) return 0
+    const whole = new Set(e.text.split(/[^\p{L}\p{N}']+/u))
+    return words.every(w => whole.has(w)) ? 1 : 2
+  }
+  found = found.map(e => [rank(e), e]).sort((a, b) => a[0] - b[0]).map(x => x[1])
+}
+function decodeId() { try { return decodeURIComponent(location.hash.slice(1)) } catch { return '' } }
+
+function count() {
+  const n = entries.length.toLocaleString('en'), id = decodeId()
+  $('count').innerHTML = !loaded ? `Loading… ${n} entries so far` :
+    id ? `${found.length ? 'One entry' : `No entry ${esc(id)}`}. <a href="#">Show all ${n}</a>` :
+    found.length === entries.length ? `${n} entries` : `${found.length.toLocaleString('en')} of ${n} entries`
+}
+function show() {
+  const pages = Math.max(1, Math.ceil(found.length / PER_PAGE))
+  page = Math.min(page, pages - 1)
+  $('list').innerHTML = found.slice(page * PER_PAGE, (page + 1) * PER_PAGE).map(article).join('')
+  if (allOpen || decodeId()) for (const d of $('list').querySelectorAll('details')) d.open = true, fill(d)
+  $('pager').hidden = pages < 2
+  $('page').textContent = `Page ${page + 1} of ${pages.toLocaleString('en')}`
+  $('prev').disabled = page === 0
+  $('next').disabled = page === pages - 1
+  count()
+}
+function update() { page = 0; search(); show() }
+
+// ---------------------------------------------------------------- events
+let timer
+$('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(filter, 150) })
+for (const id of ['conf', 'has']) $(id).addEventListener('change', filter)
+$('tools').addEventListener('submit', ev => { ev.preventDefault(); filter() })
+function filter() {                 // a search leaves the single entry of the address
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search)
+  update()
+}
+$('all').addEventListener('click', () => {
+  allOpen = !allOpen
+  $('all').setAttribute('aria-pressed', allOpen)
+  $('all').textContent = allOpen ? 'Hide all details' : 'Show all details'
+  for (const d of $('list').querySelectorAll('details')) { d.open = allOpen; if (allOpen) fill(d) }
+})
+$('list').addEventListener('toggle', ev => { if (ev.target.open) fill(ev.target) }, true)
+const turn = k => { page += k; show(); $('count').scrollIntoView() }
+$('prev').addEventListener('click', () => turn(-1))
+$('next').addEventListener('click', () => turn(1))
+addEventListener('hashchange', () => { update(); scrollTo(0, 0) })
+
+// ---------------------------------------------------------------- loading
+function add(line) {
+  if (!line) return
+  const e = JSON.parse(line)
+  e.conf = /confidence (\w+)/.exec(e.status)?.[1]
+  e.text = fold([e.id, e.name, ...[e, ...(e.gf_variants || [])].flatMap(x => Object.keys(LANGS).map(l => x.gf_examples[l]).filter(Boolean)),
+    e.alignments.wikidata?.split('/').pop() || ''].join('\n'))
+  entries.push(e); byId.set(e.id, e)
+}
+async function load() {
+  let stream
+  if (window.DecompressionStream) {
+    const r = await fetch(DATA + '.gz')
+    if (!r.ok) throw Error(`${r.status} for ${DATA}.gz`)
+    // some servers declare the file as gzip-encoded, and the browser has then unpacked it
+    stream = r.headers.get('content-encoding') === 'gzip' ? r.body : r.body.pipeThrough(new DecompressionStream('gzip'))
+  } else {
+    const r = await fetch(DATA)
+    if (!r.ok) throw Error(`${r.status} for ${DATA}`)
+    stream = r.body
+  }
+  const reader = stream.getReader(), decoder = new TextDecoder()
+  let rest = '', first = true, painted = performance.now()
+  for (;;) {
+    const {done, value} = await reader.read()
+    const lines = (rest + (done ? decoder.decode() : decoder.decode(value, {stream: true}))).split('\n')
+    rest = done ? '' : lines.pop()
+    lines.forEach(add)
+    if (done) break
+    if (first && entries.length >= PER_PAGE) { first = false; update() }
+    else if (performance.now() - painted > 200) { count(); painted = performance.now(); await new Promise(r => setTimeout(r)) }
+  }
+  loaded = true
+  // leave the first page alone if it is already right: some details may be open there
+  const before = found.slice(0, PER_PAGE)
+  search()
+  if (page === 0 && before.length === PER_PAGE && before.every((e, i) => e === found[i])) {
+    $('pager').hidden = false; $('page').textContent = `Page 1 of ${Math.ceil(found.length / PER_PAGE).toLocaleString('en')}`
+    $('prev').disabled = true; $('next').disabled = found.length <= PER_PAGE; count()
+  } else show()
+}
+addEventListener('DOMContentLoaded', () => load().catch(err => {
+  $('count').textContent = location.protocol === 'file:' ? 'The entries cannot be read from a local file: run "python3 -m http.server" in this directory and open http://localhost:8000/mathlex-browser.html'
+    : `The entries could not be loaded (${err.message}). Try reloading the page.`
+}))
+}
+</script>
+</body>
+</html>

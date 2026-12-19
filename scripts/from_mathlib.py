@@ -14,13 +14,15 @@ languages are linearized from that tree.  Needs Informath (-informath, default
 The alignments with Wikidata and sTeX are read from from-mathlib/alignments.tsv,
 which is reviewed by hand (align.py proposes candidates).
 """
-import argparse, collections, json, os, re, subprocess, sys, tempfile
+import argparse, collections, glob, gzip, html, json, os, re, subprocess, sys, tempfile
 import pgf
 import symbol_table
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['Eng', 'Fre', 'Ger', 'Swe', 'Cze']
 DOCS = 'https://leanprover-community.github.io/mathlib4_docs/'
+MI_PAGES = 'https://grammaticalframework.github.io/mathlib-informath/'
+GITHUB = 'https://github.com/GrammaticalFramework/%s/blob/%s/%s#L%d'
 A, B = '(IdentProp (StrIdent "#1"))', '(IdentProp (StrIdent "#2"))'
 # the connectives and quantifiers, hard-coded in MathCore: no Example trees
 CORE = {'CoreAndProp': (2, 'CoreAndProp %s %s' % (A, B)), 'CoreOrProp': (2, 'CoreOrProp %s %s' % (A, B)),
@@ -30,6 +32,32 @@ SYMBOLIC = {'Compar': 'BinaryEquation %s (IdentTerm (StrIdent "#1")) (IdentTerm 
             'Oper2': 'Oper2Term %s (IdentTerm (StrIdent "#1")) (IdentTerm (StrIdent "#2"))',
             'Oper': 'OperTerm %s (IdentTerm (StrIdent "#1"))',
             'Const': 'ConstTerm %s'}
+
+
+def informath_links(mi, root):
+    """a function from a Lean name, constant and file to the links to the page of the
+    definition in mathlib-informath, or to the table entry if it has no page there"""
+    pages, lines, commit = {}, {}, {}
+    for f in sorted(glob.glob(os.path.join(mi, 'definitions/*.html'))):
+        for i in re.findall(r'<div class=entry id="([^"]+)"', open(f, encoding='utf-8').read()):
+            pages.setdefault(html.unescape(i), os.path.basename(f))
+    files = {f: ('mathlib-informath', mi, f) for f in symbol_table.TABLES}
+    files['baseconstants.dkgf'] = ('informath', root, 'share/baseconstants.dkgf')
+    for repo, d, path in files.values():
+        commit[repo] = subprocess.run(['git', '-C', d, 'rev-parse', 'origin/main'], check=True, capture_output=True, text=True).stdout.strip()
+        text = subprocess.run(['git', '-C', d, 'show', commit[repo] + ':' + path], check=True, capture_output=True, text=True).stdout
+        for k, l in enumerate(text.split('\n'), 1):
+            lines[path, l.split(' :')[0]] = k
+
+    def links(name, c, file):
+        repo, _, path = files[file]
+        out = {}
+        if name in pages:
+            out['mathlib-informath'] = MI_PAGES + 'definitions/%s#%s' % (pages[name], name)
+        if (path, c) in lines and (repo == 'informath' or not out):
+            out[repo] = GITHUB % (repo, commit[repo], path, lines[path, c])
+        return out
+    return links
 
 
 class Grammar:
@@ -188,6 +216,7 @@ def main():
             continue        # never used: the constant is translated to the base
         concepts.append((c, n, suffix, e, f))
 
+    mi_links = informath_links(opt.mi, root)
     stats, out, skipped, mismatch = collections.Counter(), [], [], []
     for c, n, suffix, entry, file in concepts:
         t = types.get(n)
@@ -228,7 +257,7 @@ def main():
             dk_def = ' '.join(d['predicateDef'].split(':=', 1)[1].split()).rstrip('.')
         # the structure of a class (Monoid__structure: "monoid") is the concept of the class
         concept = c[:-len('__structure')] if suffix == 'structure' else c
-        links = {'lean': DOCS + '%s.html#%s' % (t['module'].replace('.', '/'), n)}
+        links = {'lean': DOCS + '%s.html#%s' % (t['module'].replace('.', '/'), n), **mi_links(n, c, file)}
         certainty = {}
         for tag in t['tags']:
             if tag['db'] not in links and suffix in (None, 'structure'):
@@ -260,10 +289,13 @@ def main():
         stats['latex'] += bool(latex); stats['lean_type'] += bool(t['type']); stats['dk_type'] += bool(dk_type); stats['dk_def'] += bool(dk_def)
         stats['wording without example tree'] += bool(examples and not first['gf_examples']['abstract'])
         for l in LANGS: stats[l] += l in first['gf_examples']
-        for db in ('wikidata', 'stex'): stats[db] += db in links
+        for db in ('wikidata', 'stex', 'mathlib-informath', 'informath'): stats[db] += db in links
     with open(opt.o, 'w', encoding='utf-8') as f:
         for e in out:
             f.write(json.dumps(e, ensure_ascii=False) + '\n')
+    # the copy that mathlex-browser.html reads; mtime=0: the same data gives the same file
+    with open(opt.o, 'rb') as f, open(opt.o + '.gz', 'wb') as z:
+        z.write(gzip.compress(f.read(), 9, mtime=0))
     for k, v in stats.most_common():
         print('%6d %s' % (v, k), file=sys.stderr)
     print('not in this Mathlib (%d): %s' % (len(skipped), ' '.join(skipped)), file=sys.stderr)

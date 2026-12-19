@@ -2,6 +2,14 @@
 Towards a lexical resource for mathematical languages
 
 
+## Browser
+
+[mathlex-browser.html](https://openmath.github.io/mathlex/mathlex-browser.html) shows the entries with their wordings in all languages,
+the other information and the links on demand, and a search. An entry has its own address, such as `mathlex-browser.html#mathlib:Group`.
+The page reads `from-mathlib/mathlib.jsonl.gz`, which `scripts/from_mathlib.py` writes together with the `.jsonl` file.
+To try it locally: `python3 -m http.server`, then `http://localhost:8000/mathlex-browser.html`.
+
+
 ## Data from Mathlib
 
 `from-mathlib/mathlib.jsonl` has one entry per line for each concept of Lean's
@@ -19,7 +27,7 @@ The fields are those of `scripts/dataformat.py`, with these conventions and addi
 - `gf_variants`, `latex_variants`: the other forms of the entry, if any
 - `dk_type`, `dk_def`, `lean_type`: Dedukti (without implicit and instance arguments) and Lean (with all of them)
 - `derived`: for a constant that mathlib-informath derives from the Lean constant `name`, such as `Monoid__structure`, the noun "monoid"
-- `alignments`: Lean documentation, Wikidata, sTeX ([SMGloM](https://gl.mathhub.info/smglom)), and the other databases that Mathlib's attributes refer to (Stacks, OEIS, ...);
+- `alignments`: Lean documentation, the definition in mathlib-informath (or its line in the symbol table), Wikidata, sTeX ([SMGloM](https://gl.mathhub.info/smglom)), and the other databases that Mathlib's attributes refer to (Stacks, OEIS, ...);
   `alignment_confidence` tells where each comes from: high is Mathlib's own attribute, medium the same concept as judged by Claude, low a related or a more general concept
 - `stex_sig`, `stex_macro`: those of the sTeX symbol, only where there is an alignment
 
