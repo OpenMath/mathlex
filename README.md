@@ -43,7 +43,8 @@ Corrections to the alignments go to `from-mathlib/alignments.tsv`, and correctio
     python3 scripts/from_mathlib.py
     python3 scripts/index_html.py
 
-This is enough when only wordings or alignments have changed. The Lean types are in `from-mathlib/lean-types.jsonl.gz`.
+After changes in mathlib-informath, `python3 scripts/update.py` there does all of this, the Lean types and
+the renamings of Mathlib included. By hand, the two commands are enough when only wordings or alignments have changed. The Lean types are in `from-mathlib/lean-types.jsonl.gz`.
 When mathlib-informath has new constants (the script warns about them) or a new Mathlib, make that file again first,
 with `mathlib4` beside this directory and `W` a working directory:
 

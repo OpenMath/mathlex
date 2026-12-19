@@ -2,7 +2,7 @@
 # Confidence: medium = the same concept, as far as Claude can tell; low = a more general, a more special or a related concept.
 # Not here: Mathlib's own @[wikidata] tags, which have priority and confidence high.  To be reviewed: edit or delete lines freely.
 # constant	database	target	confidence	source	label of the target	sTeX macro|signature
-Abelianization	wikidata	https://www.wikidata.org/wiki/Q318598	medium	chosen by Claude	abelianization	
+Group__Abelianization	wikidata	https://www.wikidata.org/wiki/Q318598	medium	chosen by Claude	abelianization	
 AbsConvex	wikidata	https://www.wikidata.org/wiki/Q332715	medium	found by label and checked by Claude	absolutely convex set	
 AbsoluteValue	stex	https://mathhub.info?a=smglom/arithmetics&p=mod&m=realarith&s=absolute%20value	low	found by label and checked by Claude	absolute value	realabsval|i
 AbsoluteValue	wikidata	https://www.wikidata.org/wiki/Q120812	low	found by label and checked by Claude	absolute value	
