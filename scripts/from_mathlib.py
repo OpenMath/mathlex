@@ -107,10 +107,19 @@ class Grammar:
         s = ' '.join(toks)
         if not s or re.search(r'\[\w+\]', s):
             return None
-        s = re.sub(r'\s*&\+\s*', '', s)
+        s = compound(re.sub(r'\s*&\+\s*', '', s))
         s = re.sub(r'\$ (#\d) \$', r'\1', re.sub(r'# (\d)', r'#\1', s).replace('"', ''))
         s = re.sub(r'\s+([,.;:)\]])', r'\1', s)
         return re.sub(r'([(\[])\s+', r'\1', s).strip()
+
+
+# German compounds (Informath's UtilitiesGer.compoundCN), whose parts are joined by &@:
+# the second part uncapitalized, and a linking s after -ung, -ion, -tät, -heit, -keit
+# and -schaft (Stabilisator&@Äquivalenz, Funktion&@Raum: Stabilisatoräquivalenz,
+# Funktionsraum); as Informath's Lexing.compoundTok
+def compound(s):
+    return re.sub(r'(ung|ion|tät|heit|keit|schaft)?&@(.)',
+                  lambda m: (m.group(1) + 's' if m.group(1) else '') + m.group(2).lower(), s)
 
 
 def informath_table(text, root):
